@@ -27,3 +27,8 @@ button.num { border: 0; background: none; color: var(--accent); text-decoration:
 table.res { width: 100%; border-collapse: collapse; } table.res th { text-align: left; font-weight: 400; padding: .35rem .5rem .35rem 0; border-top: 1px dashed var(--line); vertical-align: top; } table.res td { border-top: 1px dashed var(--line); padding: .35rem 0; text-align: right; }
 .unknown { color: var(--warn); background: var(--warnbg); padding: .5rem; border-radius: 6px; } .warn { color: var(--warn); font-size: .85rem; margin: .25rem 0; }
 .numwrap { display: inline-block; text-align: left; max-width: 100%; } .detail dd { white-space: pre-wrap; } .fx { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+
+.subjective { border-left: 4px solid var(--warn); background: var(--warnbg); color: var(--warn); padding: .5rem .75rem; font-weight: 600; margin: .5rem 0; }
+table.people th, table.people td { vertical-align: top; text-align: left; padding: .5rem; } table.people th:first-child { width: 28%; font-weight: 600; }
+table.people select, table.people textarea, .field textarea { width: 100%; font: inherit; padding: .35rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--fg); }
+table.people textarea { margin-top: .35rem; resize: vertical; } .field textarea { resize: vertical; }

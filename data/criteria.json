@@ -54,8 +54,8 @@
       "id": "people",
       "label": "People and society",
       "phase": 3,
-      "implemented": false,
-      "description": "The user's own ratings and notes; subjective."
+      "implemented": true,
+      "description": "Your own ratings and notes: subjective, stored only in your browser."
     }
   ]
 }

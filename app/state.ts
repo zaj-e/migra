@@ -45,7 +45,7 @@ export function sanitizeState(raw: unknown, places: Place[]): Parsed<State> {
   }
   if (isRecord(raw.inputs)) {
     const entries = Object.entries(raw.inputs);
-    if (entries.length > 200) return { ok: false, error: 'too many inputs' };
+    if (entries.length > 1500) return { ok: false, error: 'too many inputs' };
     for (const [k, v] of entries) {
       if (!KEY_RE.test(k)) return { ok: false, error: `invalid input name "${k.slice(0, 20)}"` };
       if (!(v === null || typeof v === 'boolean' || (typeof v === 'number' && Number.isFinite(v)) || (typeof v === 'string' && v.length <= 2000))) {

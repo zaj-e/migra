@@ -6,6 +6,7 @@ import { mountWork } from './work-panel';
 import { mountHealth } from './health-panel';
 import { mountClimate } from './climate-panel';
 import { mountSafety } from './safety-panel';
+import { mountPeople } from './people-panel';
 import { buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
 import { deleteAllMyData, loadSnapshots, loadState, saveSnapshots, saveState } from './storage';
 import { oldestRetrieved } from '../engine/freshness';
@@ -62,7 +63,7 @@ function renderPanels() {
     const rs = rules.filter((r) => r.criterion === cid);
     const pts = dataPoints.filter((d) => d.criterion === cid);
     const asOf = oldestRetrieved([...rs, ...pts]);
-    section.append(h('header', {}, h('h2', { text: crit.label }), h('span', { class: 'muted', text: asOf ? `Data as of ${asOf}` : 'No data yet' })));
+    section.append(h('header', {}, h('h2', { text: crit.label }), h('span', { class: cid === 'people' ? 'badge' : 'muted', text: cid === 'people' ? 'Subjective: your own view' : asOf ? `Data as of ${asOf}` : 'No data yet' })));
     if (cid === 'money') {
       const host = h('div');
       section.append(host);
@@ -71,6 +72,10 @@ function renderPanels() {
       const host = h('div');
       section.append(host);
       mountHousing(host, { state, persist, today });
+    } else if (cid === 'people') {
+      const host = h('div');
+      section.append(host);
+      mountPeople(host, { state, persist, today });
     } else if (cid === 'climate') {
       const host = h('div');
       section.append(host);
