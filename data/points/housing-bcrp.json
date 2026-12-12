@@ -1,0 +1,737 @@
+{
+  "datapoints": [
+    {
+      "id": "price-m2-usd-pe-lima-la-molina",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-la-molina",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1392.0,
+        "central": 1500.0,
+        "high": 1510.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17459PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17459PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "La Molina. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-la-molina",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-la-molina",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.4,
+        "central": 16.2,
+        "high": 18.1
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41942PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41942PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "La Molina. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-miraflores",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-miraflores",
+        "level": "zone"
+      },
+      "range": {
+        "low": 2212.0,
+        "central": 2250.0,
+        "high": 2464.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17460PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17460PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Miraflores. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-miraflores",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-miraflores",
+        "level": "zone"
+      },
+      "range": {
+        "low": 16.2,
+        "central": 17.5,
+        "high": 17.8
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41945PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41945PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Miraflores. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-san-borja",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-san-borja",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1912.0,
+        "central": 1962.0,
+        "high": 2099.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17461PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17461PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Borja. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-san-borja",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-san-borja",
+        "level": "zone"
+      },
+      "range": {
+        "low": 17.6,
+        "central": 18.1,
+        "high": 20.8
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41947PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41947PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Borja. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-san-isidro",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-san-isidro",
+        "level": "zone"
+      },
+      "range": {
+        "low": 2144.0,
+        "central": 2300.0,
+        "high": 2605.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17462PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17462PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Isidro. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-san-isidro",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-san-isidro",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.9,
+        "central": 16.2,
+        "high": 16.7
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41948PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41948PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Isidro. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-surco",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-surco",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1700.0,
+        "central": 1730.0,
+        "high": 1873.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17463PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17463PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Surco. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-surco",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-surco",
+        "level": "zone"
+      },
+      "range": {
+        "low": 16.7,
+        "central": 18.2,
+        "high": 19.8
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41950PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41950PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Surco. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-jesus-maria",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-jesus-maria",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1749.0,
+        "central": 1949.0,
+        "high": 2103.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17464PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17464PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Jesús María. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-jesus-maria",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-jesus-maria",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.7,
+        "central": 16.0,
+        "high": 17.5
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41941PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41941PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Jesús María. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-lince",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-lince",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1798.0,
+        "central": 1850.0,
+        "high": 1970.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17465PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17465PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Lince. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-lince",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-lince",
+        "level": "zone"
+      },
+      "range": {
+        "low": 14.0,
+        "central": 15.0,
+        "high": 16.2
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41943PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41943PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Lince. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-magdalena",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-magdalena",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1730.0,
+        "central": 1820.0,
+        "high": 1986.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17466PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17466PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Magdalena. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-magdalena",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-magdalena",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.2,
+        "central": 15.6,
+        "high": 16.2
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41944PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41944PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Magdalena. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-pueblo-libre",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-pueblo-libre",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1653.0,
+        "central": 1667.0,
+        "high": 1875.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17467PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17467PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Pueblo Libre. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-pueblo-libre",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-pueblo-libre",
+        "level": "zone"
+      },
+      "range": {
+        "low": 14.9,
+        "central": 17.3,
+        "high": 18.9
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41946PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41946PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Pueblo Libre. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-san-miguel",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-san-miguel",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1418.0,
+        "central": 1537.0,
+        "high": 1697.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD17468PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD17468PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Miguel. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-san-miguel",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-san-miguel",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.0,
+        "central": 16.0,
+        "high": 17.4
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41949PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41949PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "San Miguel. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-barranco",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-barranco",
+        "level": "zone"
+      },
+      "range": {
+        "low": 2373.0,
+        "central": 2463.0,
+        "high": 2556.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD37957PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD37957PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Barranco. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-barranco",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-barranco",
+        "level": "zone"
+      },
+      "range": {
+        "low": 15.3,
+        "central": 17.0,
+        "high": 17.5
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41940PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41940PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Barranco. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-usd-pe-lima-surquillo",
+      "criterion": "housing",
+      "metric": "price-per-m2-usd",
+      "place": {
+        "id": "pe-lima-surquillo",
+        "level": "zone"
+      },
+      "range": {
+        "low": 1732.0,
+        "central": 1768.0,
+        "high": 1856.0
+      },
+      "unit": "USD/m2",
+      "currency": "USD",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Venta de departamentos por distrito (dólares corrientes por m2), series PD37958PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD37958PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Surquillo. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-surquillo",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-surquillo",
+        "level": "zone"
+      },
+      "range": {
+        "low": 14.4,
+        "central": 15.1,
+        "high": 16.9
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), series PD41951PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41951PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Surquillo. Years of rent needed to equal the sale price (sale price per m2 divided by annual rent per m2). Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "price-m2-pen-pe-lima-metro",
+      "criterion": "housing",
+      "metric": "price-per-m2-pen",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "range": {
+        "low": 6713.0,
+        "central": 6812.0,
+        "high": 6916.0
+      },
+      "unit": "PEN/m2",
+      "currency": "PEN",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Departamentos (12 distritos): Precios por m2 (S/ corrientes), series PD37946PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD37946PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Aggregate of BCRP's 12 districts only (high and middle income), not the whole of Lima Metropolitana. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval. BCRP builds the housing series from Urbania listing prices (asking prices, not registered sale prices); sources describe this in BCRP studies. Apartments only, for the districts BCRP covers."
+    },
+    {
+      "id": "per-pe-lima-metro",
+      "criterion": "housing",
+      "metric": "price-to-rent-ratio",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "range": {
+        "low": 16.3,
+        "central": 16.5,
+        "high": 17.1
+      },
+      "unit": "years",
+      "period": "2025-Q1 to 2026-Q1 (5 quarters; central = median)",
+      "period_end": "2026-03-31",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "Indicador Precio de Venta/Alquiler Anual (PER), promedio, series PD41952PQ",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD41952PQ/json/2025-1/2026-4/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Average across BCRP's 12 districts, not the whole of Lima Metropolitana. Range = lowest and highest quarterly value in the window, central = median of the window. It shows how much the figure moved, not a confidence interval."
+    },
+    {
+      "id": "mortgage-tea-pen-banks-pe",
+      "criterion": "housing",
+      "metric": "mortgage-rate-tea-pen",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "range": {
+        "low": 7.46,
+        "central": 7.47,
+        "high": 7.47
+      },
+      "unit": "% per year",
+      "period": "12 months to Nov 2026 (monthly; central = median)",
+      "period_end": "2026-11-30",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData), data from SBS",
+        "title": "Tasas de interés activas promedio de las empresas bancarias, MN - Hipotecario (TEA), series PN07848NM",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07848NM/json/2025-12/2026-11/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "TEA (tasa efectiva anual) in soles, average of the banking system for mortgages. It excludes insurance and fees, so it is NOT the TCEA you would actually pay. It moves by hundredths of a point per month, which suggests an average over the loan stock rather than the rate on a new loan: ask lenders for their current TEA and TCEA (SBS publishes rates by lender, but its site could not be read automatically).",
+      "conflicts": [
+        {
+          "range": {
+            "low": 13.51,
+            "central": 13.52,
+            "high": 13.52
+          },
+          "source": {
+            "publisher": "Banco Central de Reserva del Perú (BCRPData), data from SBS",
+            "title": "Tasas de interés activas promedio de las cajas municipales, MN - Hipotecario, series PN07866NM",
+            "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07866NM/json/2025-12/2026-11/ing",
+            "kind": "official",
+            "reuse_terms": "BCRP statistics: cite BCRP as the source (terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Average mortgage rate charged by municipal savings banks (a different lender class), same 12 months."
+        }
+      ]
+    }
+  ]
+}

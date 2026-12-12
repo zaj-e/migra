@@ -1,0 +1,103 @@
+{
+  "rules": [
+    {
+      "id": "pe-mivivienda-2025",
+      "criterion": "housing",
+      "kind": "mortgage_programme",
+      "series": "pe-mivivienda",
+      "place": "pe",
+      "applies_to": [
+        "pe-first-home-buyer"
+      ],
+      "effective_from": "2025-10-25",
+      "effective_to": null,
+      "parameters": {
+        "price_min": 68800,
+        "price_max": 488800,
+        "ltv_max": 0.9,
+        "min_down_payment": 0.075,
+        "term_min_years": 5,
+        "term_max_years": 25,
+        "closing_costs_max_share": 0.05,
+        "bbp_price_ceiling": 362100,
+        "bbp_tiers": [
+          {
+            "price_from": 68800,
+            "price_to": 98100,
+            "bonus": 27400
+          },
+          {
+            "price_from": 98100,
+            "price_to": 146900,
+            "bonus": 22800
+          },
+          {
+            "price_from": 146900,
+            "price_to": 244600,
+            "bonus": 20900
+          },
+          {
+            "price_from": 244600,
+            "price_to": 362100,
+            "bonus": 7800
+          }
+        ],
+        "income_limit": null
+      },
+      "source": {
+        "publisher": "Ministerio de Vivienda, Construcción y Saneamiento (Peru), via gob.pe",
+        "title": "Crédito Mivivienda otorga bonos de hasta S/27 400 (press release, 25 Oct 2025)",
+        "url": "https://www.gob.pe/institucion/vivienda/noticias/1272417-credito-mivivienda-otorga-bonos-de-hasta-s-27-400-para-adquirir-un-inmueble-propio",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Nuevo Crédito Mivivienda (state-funded programme lent through banks): homes priced S/ 68,800 to S/ 488,800, financing up to 90% (at least 7.5% down payment), term up to 25 years, fixed instalment in soles, borrower must pass the lender's credit evaluation and own no home registered in Public Registries. Closing costs can reach 5% of the price (appraisal, title study, notary, registry, alcabala, disbursement fee). Bono del Buen Pagador (BBP) subsidy tiers by price are listed; it is for the first loan from the fund only and must be repaid on early full prepayment within 5 years, so it is shown as a possibility and never assumed. The amounts are linked to the UIT and may have been updated for 2026: check Fondo Mivivienda. NO income or debt-service limit is recorded: that depends on each lender (unknown). Rules for ordinary bank mortgages outside the programme are not recorded.",
+      "conflicts": [
+        {
+          "range": {
+            "low": 64200,
+            "high": 464200
+          },
+          "source": {
+            "publisher": "Fondo Mivivienda, via gob.pe",
+            "title": "Programa Nuevo Crédito Mivivienda",
+            "url": "https://www.gob.pe/33425-programa-nuevo-credito-mivivienda",
+            "kind": "official",
+            "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Fondo Mivivienda programme page (undated, older) gives a price range of S/ 64,200 to S/ 464,200, with the same 90% financing, 7.5% down payment and 5 to 25 year term. The October 2025 ministry release has higher caps, consistent with the programme updating each year, so it is used."
+        }
+      ]
+    },
+    {
+      "id": "pe-alcabala",
+      "criterion": "housing",
+      "kind": "transfer_tax",
+      "series": "pe-alcabala",
+      "place": "pe",
+      "applies_to": [
+        "pe-first-home-buyer",
+        "pe-mortgage-applicant"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "rate": 0.03,
+        "exempt_uit": 10,
+        "payer": "buyer",
+        "builder_first_sale_exempt_except_land": true
+      },
+      "source": {
+        "publisher": "Gobierno del Perú (gob.pe), municipal tax guidance",
+        "title": "Impuesto de Alcabala",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3444935/Impuesto%20de%20Alcabala.pdf",
+        "kind": "rule",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Alcabala (property transfer tax): 3%, paid by the buyer, on the transfer value above the first 10 UIT. The first sale of a property by a construction company is not subject to alcabala except for the land part (registered in the autovalúo), which this tool cannot split, so a new-from-builder result excludes any land portion. Collected by municipalities. effective_from is the first date verified."
+    }
+  ]
+}

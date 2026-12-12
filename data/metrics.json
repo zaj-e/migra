@@ -59,6 +59,174 @@
         "min": 0.1,
         "max": 50
       }
+    },
+    {
+      "id": "rent-1bed-monthly",
+      "criterion": "housing",
+      "label": "Average monthly rent, one-bed",
+      "unit": "EUR/month",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 300,
+        "max": 6000
+      }
+    },
+    {
+      "id": "rent-2bed-monthly",
+      "criterion": "housing",
+      "label": "Average monthly rent, two-bed",
+      "unit": "EUR/month",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 300,
+        "max": 8000
+      }
+    },
+    {
+      "id": "median-home-price",
+      "criterion": "housing",
+      "label": "Median purchase price of a home",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 40000,
+        "max": 3000000
+      }
+    },
+    {
+      "id": "median-home-price-ftb",
+      "criterion": "housing",
+      "label": "Median purchase price, first-time buyers",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 40000,
+        "max": 3000000
+      }
+    },
+    {
+      "id": "mortgage-rate-new-business",
+      "criterion": "housing",
+      "label": "Mortgage interest rate, new business (annualised agreed rate)",
+      "unit": "% per year",
+      "currency_required": false,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 0.1,
+        "max": 20
+      }
+    },
+    {
+      "id": "mortgage-cost-of-borrowing",
+      "criterion": "housing",
+      "label": "Cost of borrowing for house purchase (ECB indicator)",
+      "unit": "% per year",
+      "currency_required": false,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 0.1,
+        "max": 20
+      }
+    },
+    {
+      "id": "buying-fee-valuation",
+      "criterion": "housing",
+      "label": "Property valuation fee",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 20,
+        "max": 2000
+      }
+    },
+    {
+      "id": "buying-fee-land-registry",
+      "criterion": "housing",
+      "label": "Land registration fee",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 50,
+        "max": 5000
+      }
+    },
+    {
+      "id": "buying-fee-survey",
+      "criterion": "housing",
+      "label": "Structural survey fee (optional)",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 50,
+        "max": 5000
+      }
+    },
+    {
+      "id": "buying-fee-legal",
+      "criterion": "housing",
+      "label": "Conveyancing legal fees, before VAT",
+      "unit": "EUR",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 300,
+        "max": 10000
+      }
+    },
+    {
+      "id": "price-per-m2-usd",
+      "criterion": "housing",
+      "label": "Apartment sale price per m2 (BCRP, from Urbania listings)",
+      "unit": "USD/m2",
+      "currency_required": true,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 300,
+        "max": 9000
+      }
+    },
+    {
+      "id": "price-per-m2-pen",
+      "criterion": "housing",
+      "label": "Apartment sale price per m2, 12-district aggregate (BCRP)",
+      "unit": "PEN/m2",
+      "currency_required": true,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 1000,
+        "max": 30000
+      }
+    },
+    {
+      "id": "price-to-rent-ratio",
+      "criterion": "housing",
+      "label": "Sale price / annual rent (BCRP PER indicator)",
+      "unit": "years",
+      "currency_required": false,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 5,
+        "max": 45
+      }
+    },
+    {
+      "id": "mortgage-rate-tea-pen",
+      "criterion": "housing",
+      "label": "Average bank mortgage rate, soles (TEA)",
+      "unit": "% per year",
+      "currency_required": false,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 1,
+        "max": 25
+      }
     }
   ]
 }

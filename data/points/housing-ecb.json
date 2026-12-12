@@ -1,0 +1,56 @@
+{
+  "datapoints": [
+    {
+      "id": "mortgage-rate-new-business-ie",
+      "criterion": "housing",
+      "metric": "mortgage-rate-new-business",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 3.43,
+        "central": 3.46,
+        "high": 3.52
+      },
+      "unit": "% per year",
+      "period": "12 months to 2026-10 (monthly; central = median)",
+      "period_end": "2026-10-31",
+      "source": {
+        "publisher": "European Central Bank (MFI interest rate statistics; reporting by the Central Bank of Ireland)",
+        "title": "Bank interest rates on loans to households for house purchase (new business), Ireland, series MIR.M.IE.B.A2C.A.R.A.2250.EUR.N",
+        "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.IE.B.A2C.A.R.A.2250.EUR.N?lastNObservations=12&format=csvdata",
+        "kind": "official",
+        "reuse_terms": "ECB statistics: reuse with acknowledgement of the source per the ECB copyright notice (not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annualised agreed rate (AAR), all initial fixation periods, new business, euro. An average across lenders and products, not an offer: fixed and variable rates, and your own LTV, change the rate you would get. Range = lowest and highest monthly value in the window; central = median."
+    },
+    {
+      "id": "mortgage-cost-of-borrowing-ie",
+      "criterion": "housing",
+      "metric": "mortgage-cost-of-borrowing",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 3.49,
+        "central": 3.51,
+        "high": 3.53
+      },
+      "unit": "% per year",
+      "period": "12 months to 2026-10 (monthly; central = median)",
+      "period_end": "2026-10-31",
+      "source": {
+        "publisher": "European Central Bank (MFI interest rate statistics; reporting by the Central Bank of Ireland)",
+        "title": "Cost of borrowing for households for house purchase, Ireland, series MIR.M.IE.B.A2C.AM.R.A.2250.EUR.N",
+        "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.IE.B.A2C.AM.R.A.2250.EUR.N?lastNObservations=12&format=csvdata",
+        "kind": "official",
+        "reuse_terms": "ECB statistics: reuse with acknowledgement of the source per the ECB copyright notice (not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annualised agreed rate (AAR), all initial fixation periods, new business, euro. An average across lenders and products, not an offer: fixed and variable rates, and your own LTV, change the rate you would get. Range = lowest and highest monthly value in the window; central = median. 'Cost of borrowing' is the ECB's composite indicator."
+    }
+  ]
+}

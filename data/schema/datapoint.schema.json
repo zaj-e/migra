@@ -104,6 +104,10 @@
             "unverified"
           ],
           "description": "'unverified' = figure read from a search extract or secondary copy, not on the publisher's own page. Shown as a badge in the UI. Absent = verified on the publisher's page."
+        },
+        "period_end": {
+          "$ref": "common.schema.json#/$defs/date",
+          "description": "Last day the figure refers to. Staleness is measured from this date when present, otherwise from retrieved_on."
         }
       },
       "oneOf": [

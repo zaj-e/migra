@@ -4,7 +4,7 @@ A small static web tool that compares **living in Lima (Peru)** with **living in
 
 **It never gives a total score, ranking, verdict or "winner".** You decide.
 
-Status: **Milestone 0 (scaffold)**. The shell, schemas, checks and CI exist; the Money, Housing and Work panels are not built yet and contain no data.
+Status: **Milestones 0-2 done** (scaffold, Money, Housing). Work is next; Phase 2 and 3 criteria are not built.
 
 ## Principles
 
@@ -26,6 +26,7 @@ npm run preview    # serve dist/
 ```bash
 npm run check      # schema, plausibility, geography, rule dates, privacy guard, app safety
 npm test           # unit tests (engine, app state, checks)
+python3 -m unittest discover -s fetch   # fetcher helper tests (no network)
 npm run typecheck
 ```
 
@@ -41,7 +42,14 @@ CI runs all of these on every change. GitHub Pages is deployed by `.github/workf
 
 ## Updating data
 
-Data changes only when you ask. Fetchers in `fetch/` propose new values and print a change table (metric, place, old → new, source, period, retrieved date). Nothing is committed until you approve it. See `fetch/README.md`.
+Data changes only when you ask. Fetchers in `fetch/` propose new values and print a change table (metric, place, old → new, source, period, retrieved date). Nothing is committed until you approve it:
+
+```bash
+python3 fetch/update.py            # dry run
+python3 fetch/update.py --write    # write, then review and approve before committing
+```
+
+See `fetch/README.md`.
 
 ## Privacy
 

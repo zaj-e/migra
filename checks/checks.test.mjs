@@ -63,6 +63,16 @@ describe('data checks', () => {
     expect(e).toMatch(/low <= central <= high/);
     expect(e).toMatch(/outside plausible/);
   });
+  it('accepts a range without central (published low-high only) and a valid period_end', () => {
+    write('data/points/t.json', { datapoints: [dp({ range: { low: 1500, high: 2100 }, period_end: '2026-09-30' })] });
+    expect(errs()).toEqual([]);
+  });
+  it('fails when period_end is after retrieved_on or not a real date', () => {
+    write('data/points/t.json', { datapoints: [dp({ id: 'a', period_end: '2026-12-31' }), dp({ id: 'b', period_end: '2026-02-30' })] });
+    const e = errs().join('\n');
+    expect(e).toMatch(/period_end is after retrieved_on/);
+    expect(e).toMatch(/period_end is not a real date/);
+  });
   it('fails on implausible conflict values', () => {
     write('data/points/t.json', { datapoints: [dp({ conflicts: [{ value: 999999, source, note: 'other source' }] })] });
     expect(errs().join('\n')).toMatch(/conflict value/);

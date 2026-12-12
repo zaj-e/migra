@@ -8,7 +8,7 @@ export interface Source {
   kind: SourceKind;
   reuse_terms: string;
 }
-export interface Range { low: number; central: number; high: number }
+export interface Range { low: number; central?: number; high: number }
 export interface Conflict { value?: number; range?: Range; source: Source; retrieved_on?: string; note: string }
 
 export interface Place {
@@ -21,7 +21,7 @@ export interface Metric {
 }
 export interface DataPoint {
   id: string; criterion: string; metric: string; place: { id: string; level: Level };
-  value?: number; range?: Range; unit: string; currency?: string; period: string;
+  value?: number; range?: Range; unit: string; currency?: string; period: string; period_end?: string;
   source: Source; retrieved_on: string; notes: string; conflicts?: Conflict[]; verification?: 'verified' | 'unverified';
 }
 export interface Rule {

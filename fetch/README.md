@@ -1,11 +1,27 @@
 # fetch/ — one fetcher per source
 
-Not built yet (arrives with Milestone 1 data). Contract for every fetcher:
+Standard-library Python. Run from the repository root:
 
-- One Python module per source (`fetch/cso_pxstat.py`, `fetch/bcrp.py`, ...), standard library first.
-- Prefer official APIs (Eurostat, CSO PxStat, BCRPData, Central Bank of Ireland statistics). For listings sites use their **published reports** only; never scrape individual ads.
-- A fetcher **never writes into `data/` on its own and never commits.** It outputs proposed data points, and a runner prints the **change table**: metric, place, old value → new value, source, period, retrieved date.
-- The user approves the change table before anything is committed.
+```bash
+python3 fetch/update.py                  # dry run: prints the change table, writes nothing
+python3 fetch/update.py --only cso,ecb   # a subset
+python3 fetch/update.py --write          # writes the files; commit ONLY after the change table is approved
+```
+
+| Fetcher | Source | Writes | Notes |
+|---|---|---|---|
+| `cso.py` | CSO PxStat: HPM04, HPM05 (house prices), RIQ02 (RTB rents) | `data/points/housing-cso.json` | Kinsale uses Eircode area P17 for prices and the RTB "Kinsale, Cork" row for rents. A place with no published figure gets **no** data point (the UI falls back to a broader level and says so). |
+| `bcrp.py` | BCRPData API: apartment prices by district, price/rent ratio, bank mortgage rates | `data/points/housing-bcrp.json` | Series codes come from the BCRPData metadata catalogue. |
+| `ecb.py` | ECB Data Portal MIR: Irish mortgage rates (reported by the Central Bank of Ireland) | `data/points/housing-ecb.json` | |
+
+Rules and conventions:
+
+- A fetcher **never commits and never writes without `--write`**. The user approves the change table (metric, place, old → new, source, period, retrieved date) before anything is committed.
+- Windowed figures: `low` = minimum, `central` = median, `high` = maximum of the last 4 quarters or 12 months. This shows how much the figure moved; it is not a confidence interval.
+- `period_end` is the last day the figure describes. The UI measures staleness from it.
+- Use an honest, descriptive User-Agent (see `common.py`). Official APIs only; for listings sites use their published reports, never scrape ads.
 - API keys, if ever needed, come from environment variables supplied by repository secrets. Never log or echo them.
-- Each source entry records `reuse_terms`; do not copy report text or PDFs.
-- Run only when the user asks for an update.
+- Hand-researched data (rules, fees, FX points) is not touched by fetchers; it lives in other files and cites its source.
+- Offline tests: `python3 -m unittest discover -s fetch`.
+
+Not yet automated: FX (`data/points/money.json` is hand-entered), tax and lending rules, and the Daft.ie rental report (blocks automated access).

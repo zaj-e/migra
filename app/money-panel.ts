@@ -1,10 +1,11 @@
 import { dataPoints, places, rules, personTypes } from './data';
 import { h, numButton, type Row } from './dom';
-import { eurToPen, irelandNetPay, penToEur, peruNetPay, peruNetPayAcrossAfps, priceLevelVsUs, priceLevelRatio, type FxRate, type NetPay, type PeruNetPay } from '../engine/money';
+import { eurToPen, penToEur, priceLevelVsUs, priceLevelRatio, type FxRate } from '../engine/money';
+import { DEFAULTS, ireNet, limaNet, numIn, strIn } from './pay';
 import { isStale, ruleFreshnessMonths } from '../engine/freshness';
 import { formatValue } from './format';
 import type { State } from './state';
-import type { Conflict, DataPoint, Result, Rule } from '../engine/types';
+import type { Conflict, DataPoint, Rule } from '../engine/types';
 
 const nf = new Intl.NumberFormat('en-IE', { maximumFractionDigits: 0 });
 const money = (n: number, cur: string) => `${cur} ${nf.format(n)}`;
@@ -18,7 +19,7 @@ function sourceRows(prefix: string, src: Rule['source'] | DataPoint['source']): 
   return [[`${prefix}Source`, `${src.publisher}: ${src.title} (${src.kind})`], [`${prefix}Link`, src.url], [`${prefix}Reuse terms`, src.reuse_terms]];
 }
 function conflictRows(cs: Conflict[] | undefined, unit: string): Row[] {
-  return (cs ?? []).map((c): Row => ['Other source', `${formatValue({ value: c.value, range: c.range, unit })}: ${c.source.publisher}, ${c.source.title} (${c.source.url}). ${c.note}`]);
+  return (cs ?? []).map((c): Row => ['Other source', `${unit || c.range ? formatValue({ value: c.value, range: c.range, unit }) + ': ' : ''}${c.source.publisher}, ${c.source.title} (${c.source.url}). ${c.note}`]);
 }
 export function ruleRows(r: Rule): Row[] {
   const rows: Row[] = [
@@ -53,10 +54,6 @@ function badgeFor(rs: Rule[], today: string): HTMLElement[] {
 }
 
 interface Ctx { state: State; persist: () => void; today: string }
-const DEFAULTS = { 'ie-gross-annual': 60000, 'pe-gross-monthly': 8000 };
-const numIn = (s: State, k: string, d = 0): number => { const v = s.inputs[k]; return typeof v === 'number' && Number.isFinite(v) ? v : d; };
-const strIn = (s: State, k: string, d: string): string => { const v = s.inputs[k]; return typeof v === 'string' ? v : d; };
-
 function slider(ctx: Ctx, key: keyof typeof DEFAULTS | string, label: string, min: number, max: number, step: number, dflt: number, onChange: () => void): HTMLElement {
   const value = numIn(ctx.state, key, dflt);
   const num = h('input'); num.type = 'number'; num.min = String(min); num.step = String(step); num.value = String(value);
@@ -99,14 +96,14 @@ export function mountMoney(host: HTMLElement, ctx: Ctx): void {
     slider(ctx, 'pe-gross-monthly', 'Gross monthly base salary (S/)', 1500, 30000, 100, DEFAULTS['pe-gross-monthly'], rerender),
     select(ctx, 'pe-pension', 'Pension system', [['afp-any', 'AFP (any of the four: shows a range)'], ['onp', 'ONP (public)'], ['habitat', 'AFP Habitat'], ['integra', 'AFP Integra'], ['prima', 'AFP Prima'], ['profuturo', 'AFP Profuturo']], 'afp-any', rerender),
     check(ctx, 'pe-eps', 'I am in an EPS private health plan (changes the extraordinary bonus)', rerender),
-    slider(ctx, 'pe-expenses-monthly', 'Your monthly spending in Lima (S/), optional', 0, 20000, 100, 0, rerender),
+    slider(ctx, 'pe-expenses-monthly', 'Your monthly spending in Lima (S/), excluding housing; optional', 0, 20000, 100, 0, rerender),
   );
   const ieIn = h('div', {}, h('h3', { text: 'Ireland: your pay (euro)' }));
   ieIn.append(
     slider(ctx, 'ie-gross-annual', 'Gross annual salary (€)', 20000, 200000, 1000, DEFAULTS['ie-gross-annual'], rerender),
     select(ctx, 'ie-rules-date', 'Tax rules', [['today', 'In force today'], ['2027', 'From 1 Jan 2027 (announced in Budget 2027)']], 'today', rerender),
     h('p', { class: 'muted', text: 'Single person, one PAYE income, Class A PRSI.' }),
-    slider(ctx, 'ie-expenses-monthly', 'Your monthly spending in Ireland (€), optional', 0, 10000, 50, 0, rerender),
+    slider(ctx, 'ie-expenses-monthly', 'Your monthly spending in Ireland (€), excluding housing; optional', 0, 10000, 50, 0, rerender),
   );
   cols.append(limaIn, ieIn);
   host.append(
@@ -127,17 +124,7 @@ function renderResults(results: HTMLElement, fxBox: HTMLElement, ctx: Ctx) {
   const cross = eurToPen(1, rate(usd), rate(eur));
 
   // ---- Lima
-  const asOfPe = today;
-  const peBase = { monthlyGross: numIn(state, 'pe-gross-monthly', DEFAULTS['pe-gross-monthly']), eps: state.inputs['pe-eps'] === true, asOf: asOfPe, rules };
-  const pension = strIn(state, 'pe-pension', 'afp-any');
-  let limaLow: Result<PeruNetPay>, limaHigh: Result<PeruNetPay>;
-  if (pension === 'afp-any') {
-    const r = peruNetPayAcrossAfps(peBase);
-    limaLow = r.ok ? { ok: true, value: r.value.low } : r; limaHigh = r.ok ? { ok: true, value: r.value.high } : r;
-  } else {
-    const r = peruNetPay({ ...peBase, pension: pension === 'onp' ? { system: 'ONP' } : { system: 'AFP', afp: pension as 'habitat' } });
-    limaLow = r; limaHigh = r;
-  }
+  const { low: limaLow, high: limaHigh } = limaNet(state, today);
   const limaCol = h('div', {}, h('h3', { text: 'Lima: net pay' }));
   const peExp = numIn(state, 'pe-expenses-monthly');
   if (!limaLow.ok) limaCol.append(unknownBox(limaLow.reason));
@@ -152,7 +139,7 @@ function renderResults(results: HTMLElement, fxBox: HTMLElement, ctx: Ctx) {
       tableRow('Net cash per month (gratificaciones spread over 12 months)', range(lo.netMonthly, hi.netMonthly, 'S/'), () => derivedRows('(Gross per year − tax − pension) / 12.', ids), badgeFor(rs, today)),
       tableRow('CTS deposit per month-equivalent (employer deposit, not cash)', money(lo.ctsMonthlyEquivalent, 'S/'), () => derivedRows('Annual CTS = salary + one sixth of a gratification, deposited by the employer in May and November. Spread over 12 months here. Its tax treatment and withdrawal rules are not modelled.', ids)),
     );
-    if (peExp > 0) t.append(tableRow('Left after your spending (cash)', range(lo.netMonthly - peExp, hi.netMonthly - peExp, 'S/'), () => [['How', 'Net cash per month minus the spending you entered. The spending is your own input, not sourced data.']]));
+    if (peExp > 0) t.append(tableRow('Left after your spending, before housing (cash)', range(lo.netMonthly - peExp, hi.netMonthly - peExp, 'S/'), () => [['How', 'Net cash per month minus the spending you entered. The spending is your own input, not sourced data.']]));
     limaCol.append(t);
     const eurLo = penToEur(lo.netMonthly, rate(usd), rate(eur)).amount, eurHi = penToEur(hi.netMonthly, rate(usd), rate(eur)).amount;
     limaCol.append(h('p', { class: 'muted' }, `In euro at the cross rate: ${range(eurLo, eurHi, '€')} per month.`));
@@ -160,8 +147,7 @@ function renderResults(results: HTMLElement, fxBox: HTMLElement, ctx: Ctx) {
   }
 
   // ---- Ireland
-  const asOfIe = strIn(state, 'ie-rules-date', 'today') === '2027' && today < '2027-01-01' ? '2027-01-01' : today;
-  const ie = irelandNetPay({ grossAnnual: numIn(state, 'ie-gross-annual', DEFAULTS['ie-gross-annual']), asOf: asOfIe, household: 'single', rules });
+  const ie = ireNet(state, today);
   const ieCol = h('div', {}, h('h3', { text: 'Ireland: net pay' }));
   const ieExp = numIn(state, 'ie-expenses-monthly');
   if (!ie.ok) ieCol.append(unknownBox(ie.reason));
@@ -175,7 +161,7 @@ function renderResults(results: HTMLElement, fxBox: HTMLElement, ctx: Ctx) {
       tableRow('PRSI (Class A)', money(n.deductions[2].annual, '€'), () => derivedRows('PRSI rate in force on the date, on weekly earnings, less the PRSI credit where it applies.', n.rulesUsed), badgeFor(rs.filter((r) => r.series === 'ie-prsi-class-a'), today)),
       tableRow('Net per month', money(n.netMonthly, '€'), () => derivedRows('(Gross − income tax − USC − PRSI) / 12.', n.rulesUsed)),
     );
-    if (ieExp > 0) t.append(tableRow('Left after your spending', money(n.netMonthly - ieExp, '€'), () => [['How', 'Net per month minus the spending you entered. The spending is your own input, not sourced data.']]));
+    if (ieExp > 0) t.append(tableRow('Left after your spending, before housing', money(n.netMonthly - ieExp, '€'), () => [['How', 'Net per month minus the spending you entered. The spending is your own input, not sourced data.']]));
     ieCol.append(t);
     const pen = eurToPen(n.netMonthly, rate(usd), rate(eur)).amount;
     ieCol.append(h('p', { class: 'muted', text: `In soles at the cross rate: ${money(pen, 'S/')} per month.` }));

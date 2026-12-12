@@ -1,0 +1,122 @@
+{
+  "rules": [
+    {
+      "id": "ie-mortgage-limits-ftb",
+      "criterion": "housing",
+      "kind": "mortgage_limits",
+      "series": "ie-mortgage-limits",
+      "place": "ie",
+      "applies_to": [
+        "ie-first-time-buyer"
+      ],
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "parameters": {
+        "lti_max": 4.0,
+        "ltv_max": 0.9,
+        "min_deposit": 0.1,
+        "lender_exception_share": 0.15
+      },
+      "source": {
+        "publisher": "Central Bank of Ireland",
+        "title": "Mortgage Measures",
+        "url": "https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures",
+        "kind": "rule",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Central Bank mortgage measures for first-time buyers buying a principal home: borrowing up to 4 times gross income (single or joint income) and up to 90% of the price, so at least a 10% deposit. Lenders may lend above these limits for up to 15% of first-time-buyer lending; that is the lender's allowance, not something you can count on. Lenders also apply their own criteria (what income counts, age limits). The start date 2023-01-01 is from the 2022 framework review; the CBI page states the limits as current without a date. Whether lenders accept work-permit holders is a Work-criterion question, not recorded here.",
+      "conflicts": [
+        {
+          "value": 4,
+          "source": {
+            "publisher": "Competition and Consumer Protection Commission (Ireland)",
+            "title": "First-time buyer guide: plan your budget",
+            "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/home-buyers-guides/first-time-buyer-guide/plan-your-budget",
+            "kind": "official",
+            "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "CCPC first-time buyer guide also states up to four times gross annual income and up to 90% of the purchase price. Agrees."
+        }
+      ]
+    },
+    {
+      "id": "ie-stamp-duty-residential",
+      "criterion": "housing",
+      "kind": "stamp_duty_bands",
+      "series": "ie-stamp-duty",
+      "place": "ie",
+      "applies_to": [
+        "ie-first-time-buyer"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "bands": [
+          {
+            "up_to": 1000000,
+            "rate": 0.01
+          },
+          {
+            "up_to": 1500000,
+            "rate": 0.02
+          },
+          {
+            "up_to": null,
+            "rate": 0.06
+          }
+        ]
+      },
+      "source": {
+        "publisher": "Citizens Information (Ireland)",
+        "title": "Stamp duty on property",
+        "url": "https://www.citizensinformation.ie/en/housing/owning-a-home/buying-a-home/stamp-duty/",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Residential stamp duty: 1% up to EUR 1 million, 2% from 1 to 1.5 million, 6% above (marginal). For new builds it is charged on the price before VAT, so enter the price before VAT. Recorded here for first-time buyers; the same bands apply to other buyers but are not recorded for them. effective_from is the first date this tool verified the rule, not necessarily when it began. Help to Buy and the First Home Scheme are NOT modelled.",
+      "conflicts": [
+        {
+          "value": 0.01,
+          "source": {
+            "publisher": "Competition and Consumer Protection Commission (Ireland)",
+            "title": "From approval to closing: home buying steps",
+            "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages/from-approval-to-closing",
+            "kind": "official",
+            "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "CCPC home-buying steps page gives the same bands (1% / 2% / 6%). Agrees."
+        }
+      ]
+    },
+    {
+      "id": "ie-mortgage-term",
+      "criterion": "housing",
+      "kind": "mortgage_term",
+      "series": "ie-mortgage-term",
+      "place": "ie",
+      "applies_to": [
+        "ie-first-time-buyer"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "typical_min_years": 20,
+        "typical_max_years": 35,
+        "max_age_at_end": null
+      },
+      "source": {
+        "publisher": "Competition and Consumer Protection Commission (Ireland)",
+        "title": "Understanding Mortgages in Ireland",
+        "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "CCPC: mortgages usually run 20 to 35 years. This is market practice, not a legal limit. No lender age limit is recorded (max_age_at_end is null), so the maximum term by age is unknown. Some lenders offer specific terms for older borrowers (CCPC)."
+    }
+  ]
+}

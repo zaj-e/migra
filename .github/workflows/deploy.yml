@@ -24,6 +24,7 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm test
+      - run: python3 -m unittest discover -s fetch
       - run: npm run typecheck
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

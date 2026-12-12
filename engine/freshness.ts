@@ -27,6 +27,11 @@ export function oldestRetrieved(items: { retrieved_on: string }[]): string | nul
 
 export const DEFAULT_RULE_FRESHNESS_MONTHS = 12;
 
+/** A figure's age is measured from the end of the period it describes when known, else from when it was retrieved. */
+export function pointStaleBasis(dp: Pick<DataPoint, 'period_end' | 'retrieved_on'>): string {
+  return dp.period_end ?? dp.retrieved_on;
+}
+
 export function pointFreshnessMonths(dp: DataPoint, metrics: Metric[]): number | null {
   return metrics.find((m) => m.id === dp.metric)?.freshness_months ?? null;
 }

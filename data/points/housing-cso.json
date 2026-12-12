@@ -1,0 +1,328 @@
+{
+  "datapoints": [
+    {
+      "id": "median-price-ie-cork-city",
+      "criterion": "housing",
+      "metric": "median-home-price",
+      "place": {
+        "id": "ie-cork-city",
+        "level": "city"
+      },
+      "range": {
+        "low": 332500.0,
+        "central": 355500.0,
+        "high": 400000.0
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "2025 October to 2026 September (12 months; central = median of monthly medians)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Market-based Household Purchases of Residential Dwellings, by RPPI region (PxStat table HPM05)",
+        "url": "https://data.cso.ie/table/HPM05",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork City. Median price in each month (sales filed with Revenue's stamp duty system, market-based household purchases, all dwelling types and statuses). Range = lowest and highest monthly median; central = median of the 12 monthly medians. Neither is a 12-month median of all sales. Sales in the window: 950."
+    },
+    {
+      "id": "median-price-ie-dublin-city",
+      "criterion": "housing",
+      "metric": "median-home-price",
+      "place": {
+        "id": "ie-dublin-city",
+        "level": "city"
+      },
+      "range": {
+        "low": 448250.0,
+        "central": 480500.0,
+        "high": 493000.0
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "2025 October to 2026 September (12 months; central = median of monthly medians)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Market-based Household Purchases of Residential Dwellings, by RPPI region (PxStat table HPM05)",
+        "url": "https://data.cso.ie/table/HPM05",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin City. Median price in each month (sales filed with Revenue's stamp duty system, market-based household purchases, all dwelling types and statuses). Range = lowest and highest monthly median; central = median of the 12 monthly medians. Neither is a 12-month median of all sales. Sales in the window: 5870."
+    },
+    {
+      "id": "median-price-ie-cork",
+      "criterion": "housing",
+      "metric": "median-home-price",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 380000.0,
+        "central": 407500.0,
+        "high": 428375.0
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "2025 October to 2026 September (12 months; central = median of monthly medians)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Market-based Household Purchases of Residential Dwellings, by RPPI region (PxStat table HPM05)",
+        "url": "https://data.cso.ie/table/HPM05",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork County. Median price in each month (sales filed with Revenue's stamp duty system, market-based household purchases, all dwelling types and statuses). Range = lowest and highest monthly median; central = median of the 12 monthly medians. Neither is a 12-month median of all sales. Sales in the window: 4776."
+    },
+    {
+      "id": "median-price-ie-kinsale",
+      "criterion": "housing",
+      "metric": "median-home-price",
+      "place": {
+        "id": "ie-kinsale",
+        "level": "town"
+      },
+      "range": {
+        "low": 395000.0,
+        "central": 497500.0,
+        "high": 713100.0
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "2025 October to 2026 September (12 months; central = median of monthly medians)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Market-based Household Purchases of Residential Dwellings, by Eircode area (PxStat table HPM04)",
+        "url": "https://data.cso.ie/table/HPM04",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Eircode routing area P17 (Kinsale and the surrounding area, not only the town). Median price in each month (sales filed with Revenue's stamp duty system, market-based household purchases, all dwelling types and statuses). Range = lowest and highest monthly median; central = median of the 12 monthly medians. Neither is a 12-month median of all sales. Sales in the window: 164 (monthly counts 8 to 22); with so few sales a single sale moves the monthly median, hence the wide range."
+    },
+    {
+      "id": "median-price-ie-kinsale-ftb",
+      "criterion": "housing",
+      "metric": "median-home-price-ftb",
+      "place": {
+        "id": "ie-kinsale",
+        "level": "town"
+      },
+      "range": {
+        "low": 350000.0,
+        "central": 451517.0,
+        "high": 675000.0
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "2025 October to 2026 September (12 months; central = median of monthly medians)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Market-based Household Purchases of Residential Dwellings, by Eircode area (PxStat table HPM04)",
+        "url": "https://data.cso.ie/table/HPM04",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Eircode routing area P17 (Kinsale and the surrounding area, not only the town). Median price in each month (sales filed with Revenue's stamp duty system, market-based household purchases, all dwelling types and statuses). Range = lowest and highest monthly median; central = median of the 12 monthly medians. Neither is a 12-month median of all sales. Sales in the window: 42 (monthly counts 1 to 8); with so few sales a single sale moves the monthly median, hence the wide range. First-time buyer owner-occupier purchases only."
+    },
+    {
+      "id": "rent-1bed-ie-cork-city",
+      "criterion": "housing",
+      "metric": "rent-1bed-monthly",
+      "place": {
+        "id": "ie-cork-city",
+        "level": "city"
+      },
+      "range": {
+        "low": 1196.0,
+        "central": 1213.0,
+        "high": 1235.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork City. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median."
+    },
+    {
+      "id": "rent-2bed-ie-cork-city",
+      "criterion": "housing",
+      "metric": "rent-2bed-monthly",
+      "place": {
+        "id": "ie-cork-city",
+        "level": "city"
+      },
+      "range": {
+        "low": 1531.0,
+        "central": 1570.0,
+        "high": 1624.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork City. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median."
+    },
+    {
+      "id": "rent-2bed-ie-kinsale",
+      "criterion": "housing",
+      "metric": "rent-2bed-monthly",
+      "place": {
+        "id": "ie-kinsale",
+        "level": "town"
+      },
+      "range": {
+        "low": 1643.0,
+        "central": 1661.0,
+        "high": 1744.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Kinsale, Cork. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median."
+    },
+    {
+      "id": "rent-1bed-ie-cork",
+      "criterion": "housing",
+      "metric": "rent-1bed-monthly",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 1108.0,
+        "central": 1124.0,
+        "high": 1153.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median."
+    },
+    {
+      "id": "rent-2bed-ie-cork",
+      "criterion": "housing",
+      "metric": "rent-2bed-monthly",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 1394.0,
+        "central": 1431.0,
+        "high": 1472.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median."
+    },
+    {
+      "id": "rent-1bed-ie-dublin",
+      "criterion": "housing",
+      "metric": "rent-1bed-monthly",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 1693.0,
+        "central": 1712.0,
+        "high": 1741.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median. County Dublin level: RTB does not publish a Dublin City total in this table."
+    },
+    {
+      "id": "rent-2bed-ie-dublin",
+      "criterion": "housing",
+      "metric": "rent-2bed-monthly",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 2196.0,
+        "central": 2223.0,
+        "high": 2253.0
+      },
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "2025Q1 to 2025Q4 (4 quarters; central = median)",
+      "period_end": "2025-12-31",
+      "source": {
+        "publisher": "Residential Tenancies Board (RTB), via CSO PxStat",
+        "title": "RTB Average Monthly Rent Report (PxStat table RIQ02)",
+        "url": "https://data.cso.ie/table/RIQ02",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin. Average monthly rent of tenancies registered with the RTB in each quarter, all property types. These are rents on registered tenancies (including existing tenancies at registration), usually lower than asking rents on listing sites. Range = lowest and highest quarterly value; central = median. County Dublin level: RTB does not publish a Dublin City total in this table."
+    }
+  ]
+}

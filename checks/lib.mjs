@@ -105,11 +105,15 @@ export function checkData(root, { today = new Date().toISOString().slice(0, 10) 
       if (m.unit !== d.unit) err(f, `${w}: unit "${d.unit}" differs from metric unit "${m.unit}"`);
       if (m.currency_required && !d.currency) err(f, `${w}: currency required`);
       if (!m.currency_required && d.currency) err(f, `${w}: currency given for a non-currency metric`);
-      const nums = d.range ? [d.range.low, d.range.central, d.range.high] : [d.value];
-      if (d.range && !(d.range.low <= d.range.central && d.range.central <= d.range.high)) err(f, `${w}: range must satisfy low <= central <= high`);
+      const nums = d.range ? [d.range.low, d.range.central, d.range.high].filter((n) => n !== undefined) : [d.value];
+      if (d.range && !(d.range.low <= (d.range.central ?? d.range.low) && (d.range.central ?? d.range.high) <= d.range.high)) err(f, `${w}: range must satisfy low <= central <= high`);
+      if (d.period_end !== undefined) {
+        if (!validDate(d.period_end)) err(f, `${w}: period_end is not a real date`);
+        else if (d.period_end > d.retrieved_on) err(f, `${w}: period_end is after retrieved_on`);
+      }
       for (const n of nums) if (n < m.plausible.min || n > m.plausible.max) err(f, `${w}: ${n} outside plausible [${m.plausible.min}, ${m.plausible.max}] for ${m.id}`);
       for (const c of d.conflicts ?? []) {
-        const cn = c.range ? [c.range.low, c.range.central, c.range.high] : [c.value];
+        const cn = c.range ? [c.range.low, c.range.central, c.range.high].filter((n) => n !== undefined) : [c.value];
         for (const n of cn) if (n < m.plausible.min || n > m.plausible.max) err(f, `${w}: conflict value ${n} outside plausible range`);
         if (c.retrieved_on && !validDate(c.retrieved_on)) err(f, `${w}: conflict retrieved_on is not a real date`);
       }

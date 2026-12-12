@@ -1,0 +1,105 @@
+{
+  "datapoints": [
+    {
+      "id": "buying-fee-valuation-ie",
+      "criterion": "housing",
+      "metric": "buying-fee-valuation",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 150,
+        "high": 250
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "current guidance (undated page)",
+      "source": {
+        "publisher": "Competition and Consumer Protection Commission (Ireland)",
+        "title": "From approval to closing: home buying steps",
+        "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages/from-approval-to-closing",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Valuation of the property, paid by the buyer; \"typically around EUR 150 to EUR 250\" (CCPC). A range with no central value is published, so none is given."
+    },
+    {
+      "id": "buying-fee-land-registry-ie",
+      "criterion": "housing",
+      "metric": "buying-fee-land-registry",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 400,
+        "high": 800
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "current guidance (undated page)",
+      "source": {
+        "publisher": "Competition and Consumer Protection Commission (Ireland)",
+        "title": "From approval to closing: home buying steps",
+        "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages/from-approval-to-closing",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Registering ownership and the lender's charge at the Land Registry or Registry of Deeds; \"typically range from EUR 400 to EUR 800\" (CCPC)."
+    },
+    {
+      "id": "buying-fee-survey-ie",
+      "criterion": "housing",
+      "metric": "buying-fee-survey",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 400,
+        "high": 800
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "current guidance (undated page)",
+      "source": {
+        "publisher": "Competition and Consumer Protection Commission (Ireland)",
+        "title": "From approval to closing: home buying steps",
+        "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages/from-approval-to-closing",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "OPTIONAL. Structural survey, \"usually EUR 400 to EUR 800\" and required by some lenders for buildings over 100 years old; recommended for second-hand homes. The tool counts it only in the high end of buying costs."
+    },
+    {
+      "id": "buying-fee-legal-ie",
+      "criterion": "housing",
+      "metric": "buying-fee-legal",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 950,
+        "high": 2500
+      },
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "current guidance (undated page)",
+      "source": {
+        "publisher": "Competition and Consumer Protection Commission (Ireland)",
+        "title": "From approval to closing: home buying steps",
+        "url": "https://www.ccpc.ie/manage-your-money/buying-a-home/about-mortgages/understanding-mortgages/from-approval-to-closing",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Conveyancing solicitor, BEFORE VAT (the VAT rate is not recorded in this tool, so VAT is not added). UNVERIFIED: the EUR 950 to EUR 2,500 range comes from a search-engine extract of a CCPC page and was not found on the CCPC pages that were read in full. Solicitors set their own fees. Other small costs (title searches, mortgage registration fee, booking deposit logistics, moving and furnishing) are not included.",
+      "verification": "unverified"
+    }
+  ]
+}

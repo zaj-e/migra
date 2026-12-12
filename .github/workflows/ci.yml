@@ -18,11 +18,16 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm ci
       - name: Data, privacy and app-safety checks
         run: npm run check
       - name: Unit tests
         run: npm test
+      - name: Fetcher helper tests (no network)
+        run: python3 -m unittest discover -s fetch
       - name: Type check
         run: npm run typecheck
       - name: Build

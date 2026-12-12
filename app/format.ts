@@ -4,7 +4,7 @@ const nf = (n: number) => new Intl.NumberFormat('en-IE', { maximumFractionDigits
 
 /** "1,500 – 2,100 EUR/month (central 1,800)" or "1,800 EUR/month". Always shows the unit; ranges stay ranges. */
 export function formatValue(dp: Pick<DataPoint, 'value' | 'range' | 'unit'>): string {
-  if (dp.range) return `${nf(dp.range.low)} – ${nf(dp.range.high)} ${dp.unit} (central ${nf(dp.range.central)})`;
+  if (dp.range) return `${nf(dp.range.low)} – ${nf(dp.range.high)} ${dp.unit}${dp.range.central === undefined ? '' : ` (central ${nf(dp.range.central)})`}`;
   return `${nf(dp.value as number)} ${dp.unit}`;
 }
 
