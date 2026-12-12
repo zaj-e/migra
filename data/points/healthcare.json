@@ -1,0 +1,129 @@
+{
+  "datapoints": [
+    {
+      "id": "gp-visit-fee-ie",
+      "criterion": "healthcare",
+      "metric": "gp-visit-fee",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "unit": "EUR/visit",
+      "period": "2026 guide (undated)",
+      "source": {
+        "publisher": "Settle.ie (relocation guide)",
+        "title": "Healthcare in Ireland 2026: Is it free? What you'll pay",
+        "url": "https://settle.ie/guides/healthcare-system-ireland/",
+        "kind": "secondary",
+        "reuse_terms": "Guide website; figure cited with link, no text copied (terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Private GP visit fee for someone with no medical card or GP visit card. SECONDARY: from a relocation guide, not a survey; practices set their own fees and urban practices charge more. Out-of-hours visits cost more (EUR 60 to EUR 80 in the same guide). A range with no central value is published, so none is given.",
+      "range": {
+        "low": 50,
+        "high": 70
+      },
+      "currency": "EUR",
+      "conflicts": [
+        {
+          "range": {
+            "low": 50,
+            "high": 90
+          },
+          "source": {
+            "publisher": "ExpatFocus (guide, 2025)",
+            "title": "Ireland health service",
+            "url": "https://www.expatfocus.com/ireland/guide/ireland-health-service",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "A 2025 guide gives about EUR 50 to EUR 90 depending on location (search extract)."
+        },
+        {
+          "range": {
+            "low": 40,
+            "high": 50
+          },
+          "source": {
+            "publisher": "Wise (guide)",
+            "title": "Healthcare in Ireland",
+            "url": "https://wise.com/gb/blog/healthcare-system-in-ireland",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "An older guide gives EUR 40 to EUR 50 on average (search extract)."
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "health-insurance-avg-premium-ie-2026q2",
+      "criterion": "healthcare",
+      "metric": "health-insurance-weighted-avg-premium",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "unit": "EUR/year",
+      "period": "Q2 2026 (to 30 June)",
+      "source": {
+        "publisher": "Health Insurance Authority (Ireland)",
+        "title": "Health insurance market membership declines for first time since 2020 (Q2 2026 market bulletin)",
+        "url": "https://www.hia.ie/sites/default/files/2026-09/Quarter%202%202026%20Market%20Bulletin%20PR.pdf",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Weighted average premium per adult paid across the Irish market, EUR 1,950 (EUR 1,960 in Q1; up 2.7% since the start of the year; Laya and Vhi raised prices about 2.7% from 1 October 2026). It is an average over all plans, not what a given plan or age costs, and it excludes lifetime loadings. The HIA publication does not state whether it is before or after tax relief at source; check the HIA price comparison tool for real plans.",
+      "value": 1950,
+      "currency": "EUR",
+      "period_end": "2026-06-30"
+    },
+    {
+      "id": "health-insurance-coverage-any-pe-2025q3",
+      "criterion": "healthcare",
+      "metric": "health-insurance-coverage-any",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "unit": "% of population",
+      "period": "Q3 2025",
+      "source": {
+        "publisher": "Instituto Nacional de Estadística e Informática (INEI), via gob.pe",
+        "title": "El 93,9% de la población del país contó con algún seguro de salud en el tercer trimestre de 2025",
+        "url": "https://www.gob.pe/institucion/inei/noticias/1318894-el-93-9-de-la-poblacion-del-pais-conto-con-algun-seguro-de-salud-en-el-tercer-trimestre-de-2025",
+        "kind": "official",
+        "reuse_terms": "INEI statistics: cite INEI as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Share of the population that reported having some health insurance (public or private) in the INEI household survey. National; not Lima-specific (no Lima figure for the whole population was found).",
+      "value": 93.9,
+      "period_end": "2025-09-30"
+    },
+    {
+      "id": "health-insurance-coverage-sis-only-pe-2025q3",
+      "criterion": "healthcare",
+      "metric": "health-insurance-coverage-sis-only",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "unit": "% of population",
+      "period": "Q3 2025",
+      "source": {
+        "publisher": "Instituto Nacional de Estadística e Informática (INEI), via gob.pe",
+        "title": "El 93,9% de la población del país contó con algún seguro de salud en el tercer trimestre de 2025",
+        "url": "https://www.gob.pe/institucion/inei/noticias/1318894-el-93-9-de-la-poblacion-del-pais-conto-con-algun-seguro-de-salud-en-el-tercer-trimestre-de-2025",
+        "kind": "official",
+        "reuse_terms": "INEI statistics: cite INEI as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Share of the population insured only through the SIS (Seguro Integral de Salud, the state scheme for people without other cover). National. SIS is not the route for formal employees, who are covered by EsSalud; the figure is context for how the system is used.",
+      "value": 64.9,
+      "period_end": "2025-09-30"
+    }
+  ]
+}

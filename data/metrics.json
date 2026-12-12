@@ -347,6 +347,54 @@
         "min": 1,
         "max": 20000
       }
+    },
+    {
+      "id": "gp-visit-fee",
+      "criterion": "healthcare",
+      "label": "Private GP visit fee",
+      "unit": "EUR/visit",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 10,
+        "max": 300
+      }
+    },
+    {
+      "id": "health-insurance-weighted-avg-premium",
+      "criterion": "healthcare",
+      "label": "Weighted average private health insurance premium per adult",
+      "unit": "EUR/year",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 200,
+        "max": 10000
+      }
+    },
+    {
+      "id": "health-insurance-coverage-any",
+      "criterion": "healthcare",
+      "label": "Population with some health insurance",
+      "unit": "% of population",
+      "currency_required": false,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 1,
+        "max": 100
+      }
+    },
+    {
+      "id": "health-insurance-coverage-sis-only",
+      "criterion": "healthcare",
+      "label": "Population insured only through the SIS",
+      "unit": "% of population",
+      "currency_required": false,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 0,
+        "max": 100
+      }
     }
   ]
 }

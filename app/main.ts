@@ -3,6 +3,7 @@ import { h } from './dom';
 import { mountMoney } from './money-panel';
 import { mountHousing } from './housing-panel';
 import { mountWork } from './work-panel';
+import { mountHealth } from './health-panel';
 import { buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
 import { deleteAllMyData, loadSnapshots, loadState, saveSnapshots, saveState } from './storage';
 import { oldestRetrieved } from '../engine/freshness';
@@ -11,7 +12,7 @@ import type { DataPoint, Rule } from '../engine/types';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
-const PHASE1 = criteria.filter((c) => c.phase === 1).map((c) => c.id);
+const ACTIVE_CRITERIA = criteria.filter((c) => c.implemented).map((c) => c.id);
 let state: State = loadState(places);
 let snapshots: Snapshot[] = loadSnapshots(places);
 const today = new Date().toISOString().slice(0, 10);
@@ -22,7 +23,7 @@ function say(msg: string) { $('status').textContent = msg; }
 /** Data the active criteria use for the two selected places (own level and broader levels only). */
 function relevant(): { points: DataPoint[]; rules: Rule[] } {
   const ids = new Set([...placeIdsFor(places, state.selection.lima), ...placeIdsFor(places, state.selection.ireland)]);
-  const on = (c: string) => PHASE1.includes(c);
+  const on = (c: string) => ACTIVE_CRITERIA.includes(c);
   return {
     points: dataPoints.filter((d) => on(d.criterion) && ids.has(d.place.id)),
     rules: rules.filter((r) => on(r.criterion) && ids.has(r.place)),
@@ -53,7 +54,7 @@ function renderPickers() {
 function renderPanels() {
   const main = $('panels');
   main.replaceChildren();
-  for (const cid of PHASE1) {
+  for (const cid of ACTIVE_CRITERIA) {
     const crit = criteria.find((c) => c.id === cid)!;
     const section = h('section', { class: 'panel' });
     const rs = rules.filter((r) => r.criterion === cid);
@@ -68,6 +69,10 @@ function renderPanels() {
       const host = h('div');
       section.append(host);
       mountHousing(host, { state, persist, today });
+    } else if (cid === 'healthcare') {
+      const host = h('div');
+      section.append(host);
+      mountHealth(host, { state, persist, today });
     } else if (cid === 'work') {
       const host = h('div');
       section.append(host);

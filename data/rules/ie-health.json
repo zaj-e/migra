@@ -1,0 +1,181 @@
+{
+  "rules": [
+    {
+      "id": "ie-hospital-charges",
+      "criterion": "healthcare",
+      "kind": "health_charges",
+      "series": "ie-hospital-charges",
+      "place": "ie",
+      "applies_to": [
+        "ie-stamp1-critical-skills",
+        "ie-resident-employee"
+      ],
+      "effective_from": "2023-04-17",
+      "effective_to": null,
+      "parameters": {
+        "ed_charge_eur": 100,
+        "injury_unit_charge_eur": 75,
+        "ed_charge_waived_with_gp_referral": true,
+        "public_inpatient_charge_abolished_on": "2023-04-17",
+        "ordinary_residence_months": 12
+      },
+      "source": {
+        "publisher": "Citizens Information (Ireland)",
+        "title": "Charges for hospital services",
+        "url": "https://www.citizensinformation.ie/en/health/health-services/gp-and-hospital-services/hospital-charges/",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Public hospitals: people who live in Ireland and intend to stay at least a year (\"ordinarily resident\") can use public in-patient and out-patient services. Public in-patient and day-service fees were abolished on 17 April 2023. Emergency department: EUR 100 if you attend without a GP referral (none with a referral letter, with a medical card, or if you are admitted); injury units EUR 75 (none with a medical card or a GP referral). Private patients in public hospitals are charged (EUR 407 to EUR 1,000 per overnight depending on hospital category and room, rates from 2014) and may claim part back from insurance; this is not modelled. The hardship waiver is at the HSE's discretion.",
+      "conflicts": [
+        {
+          "value": 80,
+          "source": {
+            "publisher": "Dáil bill document (2023), as found by a search engine",
+            "title": "Health (Abolition of Public Inpatient Charges) Bill 2023",
+            "url": "https://assets.gov.ie/245559/6e2e6ed8-946c-4918-a8b7-a74b81c70f92.pdf",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "An older source, and some search results, still describe a EUR 80 per day charge (up to EUR 800 in 12 months). It no longer applies: Citizens Information says the charge was abolished from 17 April 2023, and the Settle guide agrees."
+        }
+      ]
+    },
+    {
+      "id": "ie-drugs-payment-scheme",
+      "criterion": "healthcare",
+      "kind": "prescription_cap",
+      "series": "ie-dps",
+      "place": "ie",
+      "applies_to": [
+        "ie-stamp1-critical-skills",
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "monthly_cap_eur": 80,
+        "ordinary_residence_months": 12
+      },
+      "source": {
+        "publisher": "Citizens Information (Ireland)",
+        "title": "Drugs Payment Scheme",
+        "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/drugs-payment-scheme/",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Drugs Payment Scheme: you and your family pay at most EUR 80 a month for approved prescribed drugs and some appliances; use one pharmacy, or claim a refund of what you paid above EUR 80 if you used several. Requires ordinary residence (living in Ireland and intending to stay at least a year). Medical card holders pay different, per-item charges, not modelled. effective_from is the first date verified."
+    },
+    {
+      "id": "ie-medical-card-means-test",
+      "criterion": "healthcare",
+      "kind": "health_means_test",
+      "series": "ie-cards-means-test",
+      "place": "ie",
+      "applies_to": [
+        "ie-stamp1-critical-skills",
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "basis": "weekly net income (after tax, USC and PRSI)",
+        "age_band": "under 66 (GP visit card: under 70)",
+        "medical_card": {
+          "single_living_alone": 184,
+          "single_living_with_family": 164
+        },
+        "gp_visit_card": {
+          "single_living_alone": 418,
+          "single_living_with_family": 373,
+          "couple": 607
+        }
+      },
+      "source": {
+        "publisher": "Citizens Information (Ireland)",
+        "title": "Medical card means test for under 70s",
+        "url": "https://www.citizensinformation.ie/en/health/medical-cards-and-gp-visit-cards/medical-card-means-test-under-70s/",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Basic weekly income limits (EUR) for the HSE means test for people under 70 (medical card under 66). Medical card: single person living alone 184, living with family 164. GP visit card: single living alone 418, living with family 373, couple 607. Income is net of tax, USC and PRSI; savings, investments and property other than the home count, and the HSE allows deductions (for example for some costs) and can award a discretionary card. A GP visit card gives free GP visits (drugs are not free). Children under 8 and people over 70 qualify without a means test. This tool only compares your net weekly pay with the basic rate: it cannot decide eligibility.",
+      "conflicts": [
+        {
+          "value": 418,
+          "source": {
+            "publisher": "Citizens Information (Ireland)",
+            "title": "GP visit cards",
+            "url": "https://www.citizensinformation.ie/en/health/medical-cards-and-gp-visit-cards/gp-visit-cards/",
+            "kind": "official",
+            "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "The Citizens Information GP visit card page gives the same GP visit card limits (418 / 373 / 607)."
+        }
+      ]
+    },
+    {
+      "id": "ie-health-insurance-lcr",
+      "criterion": "healthcare",
+      "kind": "insurance_loading",
+      "series": "ie-health-insurance-lcr",
+      "place": "ie",
+      "applies_to": [
+        "ie-stamp1-critical-skills",
+        "ie-resident-employee"
+      ],
+      "effective_from": "2015-05-01",
+      "effective_to": null,
+      "parameters": {
+        "start_age": 35,
+        "loading_per_year": 0.02,
+        "max_loading": 0.7,
+        "max_loading_years": 10,
+        "exempt_if_bought_within_months_of_becoming_resident": 9,
+        "applies_to": "inpatient plans only"
+      },
+      "source": {
+        "publisher": "Health Insurance Authority (Ireland)",
+        "title": "Lifetime community rating (LCR)",
+        "url": "https://www.hia.ie/information/lifetime-community-rating-lcr",
+        "kind": "official",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Lifetime Community Rating: if you first buy inpatient health insurance at age 35 or over you pay a loading of 2% of the gross premium for each year above age 34 that you were without cover, up to 70% (age 69+). The loading is paid for a maximum of 10 years. Previous periods of cover reduce it year for year (not cover as a child). If you move to Ireland from abroad and buy insurance within nine months of becoming resident, no loading applies; after that, the loading applies if you are 35 or over. Cash plans do not count. Loadings apply to those who first buy after April 2015."
+    },
+    {
+      "id": "ie-health-insurance-tax-relief-2026",
+      "criterion": "healthcare",
+      "kind": "tax_relief",
+      "series": "ie-health-insurance-tax-relief",
+      "place": "ie",
+      "applies_to": [
+        "ie-stamp1-critical-skills",
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "rate": 0.2,
+        "adult_cap_eur": 1000,
+        "adult_max_credit_eur": 200,
+        "child_cap_eur": 500,
+        "child_max_credit_eur": 100
+      },
+      "source": {
+        "publisher": "Revenue (Ireland)",
+        "title": "Tax Relief at Source (TRS) from 1 January 2026",
+        "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/medical-insurance-premiums/trs-from-010126.aspx",
+        "kind": "rule",
+        "reuse_terms": "Public sector information; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "From 1 January 2026, tax relief at source on health insurance is at the standard rate of 20% on the lesser of the premium and EUR 1,000 per adult (EUR 500 per child), so at most EUR 200 per adult (EUR 100 per child); the insurer gives it as a discount. A blended lower rate can still apply to policies with dental cover. Revenue says the practice may change. Whether the relief is based on the premium before or after the lifetime loading is not stated; for premiums above EUR 1,000 the answer is the same (EUR 200)."
+    }
+  ]
+}

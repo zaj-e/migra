@@ -26,7 +26,8 @@
       "id": "healthcare",
       "label": "Healthcare",
       "phase": 2,
-      "implemented": false
+      "implemented": true,
+      "description": "How each system works, public charges, private insurance or EPS, copays as ranges."
     },
     {
       "id": "education",

@@ -1,0 +1,124 @@
+{
+  "rules": [
+    {
+      "id": "pe-essalud-regular",
+      "criterion": "healthcare",
+      "kind": "health_system",
+      "series": "pe-essalud",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "employer_contribution_rate": 0.09,
+        "employee_pays": false,
+        "min_base_pen": 1130,
+        "covered": [
+          "the worker",
+          "spouse or partner",
+          "minor children",
+          "adult child with total disability",
+          "pregnant mother"
+        ]
+      },
+      "source": {
+        "publisher": "Gobierno del Perú (gob.pe), SUNAT",
+        "title": "Aportes a EsSalud recaudados por Sunat",
+        "url": "https://www.gob.pe/7942-aportes-a-essalud-recaudados-por-sunat",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "EsSalud (social health insurance) covers employees of formal companies and their dependants (spouse or partner, minor children, an adult child with total disability, and a pregnant mother). The employer registers, declares and pays 9% of the employee's income each month; it is not deducted from the employee. The minimum base is the minimum wage (S/ 1,130 per gob.pe). Coverage covers preventive, health, economic and social benefits. No per-visit charge, waiting-time or quality figure is recorded: older EsSalud documents mention a small deductible per consultation (S/ 5 in one, S/ 10 in another) but are old and conflicting, so it is treated as unknown.",
+      "conflicts": [
+        {
+          "value": 5,
+          "source": {
+            "publisher": "EsSalud (older affiliation contract), as found by a search engine",
+            "title": "EsSalud contrato de afiliación personal",
+            "url": "https://www.essalud.gob.pe/downloads/contrato_de_afiliacion_personal.pdf",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "A deductible of S/ 5 per medical or dental consultation, not applied to prescriptions, emergencies, maternity or preventive care (search extract of an old document). An EsSalud institutional manual gives S/ 10. Not verified and probably out of date."
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "pe-eps-contribution-split",
+      "criterion": "healthcare",
+      "kind": "health_system",
+      "series": "pe-eps-split",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "eps_share_of_payroll": 0.0225,
+        "essalud_share_of_payroll": 0.0675,
+        "worker_keeps_essalud_complex_layer": true,
+        "eps_covers_simple_layer": true
+      },
+      "source": {
+        "publisher": "Poder Judicial del Perú (staff benefits page)",
+        "title": "Entidades Prestadoras de Salud (EPS): cómo funciona el sistema EPS",
+        "url": "https://www.pj.gob.pe/wps/wcm/connect/bienestarsocial/s_bien_social/as_seguros/as_eps",
+        "kind": "official",
+        "reuse_terms": "Peruvian public-sector publication; cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "An EPS (Entidad Prestadora de Salud) is a private health plan supervised by SUSALUD that an employer can choose for its workers. When it does, the employer's 9% contribution splits: 2.25% of payroll to the EPS and 6.75% still to EsSalud. The worker keeps the right to be treated at EsSalud for the complex (\"capa compleja\") layer and legal subsidies; the EPS must cover the simple layer and may give more. Dependants can usually be added to an EPS at extra cost to the worker, set by the plan; no plan prices are recorded because they differ by employer."
+    },
+    {
+      "id": "pe-eps-copay-cap",
+      "criterion": "healthcare",
+      "kind": "health_copay_cap",
+      "series": "pe-eps-copay-cap",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2022-08-23",
+      "effective_to": null,
+      "parameters": {
+        "outpatient_cap_share_of_monthly_income": 0.02,
+        "inpatient_cap_share_of_monthly_income": 0.1,
+        "no_copay_for": [
+          "emergency care",
+          "maternity",
+          "preventive and wellbeing services"
+        ],
+        "waivable_by_individual_consent": true
+      },
+      "source": {
+        "publisher": "Gobierno del Perú (gob.pe), SUSALUD-approved model contract",
+        "title": "Anexo N° 1: Cláusulas generales del contrato de aseguramiento en salud, afiliados regulares EPS (23 Aug 2022)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3591803/Anexo%20N%20%201%20-%20Cl%C3%A1usulas%20generales%20afiliados%20regulares%20EPS-%2023.08.2022.pdf.pdf",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector document; cited with link, no text copied."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "EPS model contract (SUSALUD-approved annex, 23 Aug 2022): unless each worker individually agrees otherwise when the plan is chosen, copays may not exceed 2% of the worker's monthly income per outpatient attention, nor 10% per hospital attention. Emergency care, maternity and preventive services have no copay. The actual copay of a plan (fixed amounts or percentages) is in the plan and is not recorded. The contract does not say whether \"monthly income\" is gross or net; the tool uses gross salary. effective_from is the date of the document; the rule may be older.",
+      "conflicts": [
+        {
+          "value": 0.02,
+          "source": {
+            "publisher": "Search extract: EsSalud creation law and model EPS contract",
+            "title": "Ley 27056 / D.S. 009-97-SA reference to copay caps",
+            "url": "https://www.essalud.gob.pe/transparencia/pdf/publicacion/LEY27056ESSALUD.pdf",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Older sources repeat the same 2% / 10% caps. Agrees."
+        }
+      ]
+    }
+  ]
+}
