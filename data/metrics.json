@@ -395,6 +395,150 @@
         "min": 0,
         "max": 100
       }
+    },
+    {
+      "id": "temp-mean",
+      "criterion": "climate",
+      "label": "Mean temperature (annual mean; range = coldest to warmest month)",
+      "unit": "°C",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": -15,
+        "max": 40
+      }
+    },
+    {
+      "id": "temp-daily-max-annual",
+      "criterion": "climate",
+      "label": "Mean daily maximum temperature, annual",
+      "unit": "°C",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": -15,
+        "max": 50
+      }
+    },
+    {
+      "id": "temp-daily-min-annual",
+      "criterion": "climate",
+      "label": "Mean daily minimum temperature, annual",
+      "unit": "°C",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": -25,
+        "max": 35
+      }
+    },
+    {
+      "id": "frost-days-annual",
+      "criterion": "climate",
+      "label": "Days with air frost per year",
+      "unit": "days/year",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": 0,
+        "max": 366
+      }
+    },
+    {
+      "id": "rain-total-annual",
+      "criterion": "climate",
+      "label": "Annual rainfall total",
+      "unit": "mm/year",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "id": "rain-days-02mm-annual",
+      "criterion": "climate",
+      "label": "Days with at least 0.2 mm of rain per year",
+      "unit": "days/year",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": 0,
+        "max": 366
+      }
+    },
+    {
+      "id": "rain-days-5mm-annual",
+      "criterion": "climate",
+      "label": "Days with at least 5 mm of rain per year",
+      "unit": "days/year",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": 0,
+        "max": 366
+      }
+    },
+    {
+      "id": "sunshine-hours-per-day-annual",
+      "criterion": "climate",
+      "label": "Bright sunshine, mean hours per day, annual",
+      "unit": "hours/day",
+      "currency_required": false,
+      "freshness_months": 120,
+      "plausible": {
+        "min": 0,
+        "max": 14
+      }
+    },
+    {
+      "id": "homicide-rate",
+      "criterion": "safety",
+      "label": "Intentional homicides per 100,000 people (national)",
+      "unit": "per 100,000 people",
+      "currency_required": false,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 0,
+        "max": 150
+      }
+    },
+    {
+      "id": "victimisation-any-crime-pct",
+      "criterion": "safety",
+      "label": "People who were a victim of crime in the last 12 months (survey)",
+      "unit": "% of population",
+      "currency_required": false,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 0,
+        "max": 100
+      }
+    },
+    {
+      "id": "feel-safe-walking-local-pct",
+      "criterion": "safety",
+      "label": "Feel very or fairly safe walking in the local area (survey)",
+      "unit": "% of population",
+      "currency_required": false,
+      "freshness_months": 36,
+      "plausible": {
+        "min": 0,
+        "max": 100
+      }
+    },
+    {
+      "id": "perceive-insecurity-night-pct",
+      "criterion": "safety",
+      "label": "Perceive insecurity walking alone in the neighbourhood at night (survey)",
+      "unit": "% of population",
+      "currency_required": false,
+      "freshness_months": 6,
+      "plausible": {
+        "min": 0,
+        "max": 100
+      }
     }
   ]
 }

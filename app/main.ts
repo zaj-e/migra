@@ -4,6 +4,8 @@ import { mountMoney } from './money-panel';
 import { mountHousing } from './housing-panel';
 import { mountWork } from './work-panel';
 import { mountHealth } from './health-panel';
+import { mountClimate } from './climate-panel';
+import { mountSafety } from './safety-panel';
 import { buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
 import { deleteAllMyData, loadSnapshots, loadState, saveSnapshots, saveState } from './storage';
 import { oldestRetrieved } from '../engine/freshness';
@@ -69,6 +71,14 @@ function renderPanels() {
       const host = h('div');
       section.append(host);
       mountHousing(host, { state, persist, today });
+    } else if (cid === 'climate') {
+      const host = h('div');
+      section.append(host);
+      mountClimate(host, { state, persist, today });
+    } else if (cid === 'safety') {
+      const host = h('div');
+      section.append(host);
+      mountSafety(host, { state, persist, today });
     } else if (cid === 'healthcare') {
       const host = h('div');
       section.append(host);

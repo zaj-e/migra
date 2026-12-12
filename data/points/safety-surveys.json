@@ -1,0 +1,92 @@
+{
+  "datapoints": [
+    {
+      "id": "victimisation-any-crime-ie-2025",
+      "criterion": "safety",
+      "metric": "victimisation-any-crime-pct",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 19,
+      "unit": "% of population",
+      "period": "survey fieldwork Q2-Q3 2025, previous 12 months",
+      "period_end": "2025-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Crime and Victimisation 2025: key findings (published 14 Sep 2026)",
+        "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cv/crimeandvictimisation2025/keyfindings/",
+        "kind": "official",
+        "reuse_terms": "CSO statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "National household survey of adults aged 18 and over: 19% said they had been a victim of some form of personal crime in the 12 months before interview (10% in 2019). Personal crime includes violent crime (assault, violent theft), non-violent theft and fraud: fraud alone affected 11% (card payment fraud is 45% of it), non-violent theft 8%, violent theft 3%, physical assault 4%. 5% of households had a burglary or vandalism incident. Only 30% of personal crime victims reported it to the Gardaí. The 2025 survey changed to web and telephone collection (7,654 valid responses, 51% response), which may affect comparison with 2019. National: there is no Cork, Kinsale or Dublin figure. NOT directly comparable with the other country's survey figure: different questions and offence lists, age groups (15+ in Peru, 18+ in Ireland), area (urban Lima and Callao versus all of Ireland), survey method and period."
+    },
+    {
+      "id": "victimisation-any-crime-pe-lima-callao-2026",
+      "criterion": "safety",
+      "metric": "victimisation-any-crime-pct",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "value": 25.4,
+      "unit": "% of population",
+      "period": "rolling semester April-September 2026, previous 12 months (provisional)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Instituto Nacional de Estadística e Informática (INEI)",
+        "title": "Estadísticas de seguridad ciudadana: semestre móvil abril-setiembre 2026 (ENAPRES), provisional",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-seguridad-abril-set-2026.pdf",
+        "kind": "official",
+        "reuse_terms": "INEI statistics: cite INEI as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "ENAPRES household survey, population aged 15 and over in urban Lima Metropolitana AND the Constitutional Province of Callao (published together, so it is slightly wider than Lima Metropolitana): 25.4% were a victim of some crime in the previous 12 months (26.6% in April-September 2025; national urban 23.0%; 'principal cities' 24.7%). The crimes counted include robbery or attempted robbery of money, wallet or phone, vehicle and business robbery, cyber-crime, scams, threats and intimidation, sexual abuse and extortion. 9.0% were victims of a crime committed with a firearm and 19.8% of victims reported it. Provisional figures (P). No district-level figure. NOT directly comparable with the other country's survey figure: different questions and offence lists, age groups (15+ in Peru, 18+ in Ireland), area (urban Lima and Callao versus all of Ireland), survey method and period."
+    },
+    {
+      "id": "feel-safe-walking-local-ie-2025",
+      "criterion": "safety",
+      "metric": "feel-safe-walking-local-pct",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 85,
+      "unit": "% of population",
+      "period": "survey fieldwork Q2-Q3 2025",
+      "period_end": "2025-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Crime and Victimisation 2025: key findings (published 14 Sep 2026)",
+        "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cv/crimeandvictimisation2025/keyfindings/",
+        "kind": "official",
+        "reuse_terms": "CSO statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Share of adults who felt very safe or fairly safe walking in their local area, alone or accompanied (CSO Crime and Victimisation 2025). National. This is a feeling of safety, not a crime rate, and the question differs from the Peruvian one (which asks about feeling insecure walking alone at night)."
+    },
+    {
+      "id": "perceive-insecurity-night-pe-lima-callao-2026",
+      "criterion": "safety",
+      "metric": "perceive-insecurity-night-pct",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "value": 58.0,
+      "unit": "% of population",
+      "period": "rolling semester April-September 2026 (provisional)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Instituto Nacional de Estadística e Informática (INEI)",
+        "title": "Estadísticas de seguridad ciudadana: semestre móvil abril-setiembre 2026 (ENAPRES), provisional",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-seguridad-abril-set-2026.pdf",
+        "kind": "official",
+        "reuse_terms": "INEI statistics: cite INEI as the source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Share of people aged 15 and over in urban Lima Metropolitana and Callao who perceive insecurity when walking alone in their neighbourhood at night (54.3% nationally in urban areas). A feeling of insecurity, not a crime rate, and the question differs from the Irish one (feeling safe walking in the local area, alone or accompanied, by day or night). Provisional."
+    }
+  ]
+}

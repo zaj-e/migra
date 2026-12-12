@@ -40,13 +40,15 @@
       "id": "climate",
       "label": "Climate",
       "phase": 3,
-      "implemented": false
+      "implemented": true,
+      "description": "Official 1991-2020 climate normals: temperature, rain, sunshine."
     },
     {
       "id": "safety",
       "label": "Safety",
       "phase": 3,
-      "implemented": false
+      "implemented": true,
+      "description": "Official crime statistics, with their comparability limits stated."
     },
     {
       "id": "people",

@@ -1,0 +1,56 @@
+{
+  "datapoints": [
+    {
+      "id": "homicide-rate-ie",
+      "criterion": "safety",
+      "metric": "homicide-rate",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 0.44,
+        "central": 0.65,
+        "high": 0.79
+      },
+      "unit": "per 100,000 people",
+      "period": "2017-2021 (same five years for both countries; central = median)",
+      "period_end": "2021-12-31",
+      "source": {
+        "publisher": "World Bank (WDI), data compiled from UNODC",
+        "title": "Intentional homicides (per 100,000 people), VC.IHR.PSRC.P5",
+        "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed). Underlying data: UNODC."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Ireland, national. Intentional homicide victims per 100,000 people, UNODC definition, the most comparable crime indicator across countries because homicide is the offence least affected by whether it is reported. Range = lowest and highest year in the window; central = median. Both countries use the same years (2017 to 2021) because Peru's series ends in 2021 while Ireland's runs to 2023. National figure: it says nothing about Lima versus Cork or Dublin, and each country's recording practices differ. Latest Irish year available: 2023."
+    },
+    {
+      "id": "homicide-rate-pe",
+      "criterion": "safety",
+      "metric": "homicide-rate",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "range": {
+        "low": 5.8,
+        "central": 7.69,
+        "high": 8.6
+      },
+      "unit": "per 100,000 people",
+      "period": "2017-2021 (same five years for both countries; central = median)",
+      "period_end": "2021-12-31",
+      "source": {
+        "publisher": "World Bank (WDI), data compiled from UNODC",
+        "title": "Intentional homicides (per 100,000 people), VC.IHR.PSRC.P5",
+        "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed). Underlying data: UNODC."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Peru, national. Intentional homicide victims per 100,000 people, UNODC definition, the most comparable crime indicator across countries because homicide is the offence least affected by whether it is reported. Range = lowest and highest year in the window; central = median. Both countries use the same years (2017 to 2021) because Peru's series ends in 2021 while Ireland's runs to 2023. National figure: it says nothing about Lima versus Cork or Dublin, and each country's recording practices differ."
+    }
+  ]
+}

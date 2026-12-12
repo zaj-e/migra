@@ -1,6 +1,7 @@
 import type { DataPoint, Place } from '../engine/types';
 
-const nf = (n: number) => new Intl.NumberFormat('en-IE', { maximumFractionDigits: Math.abs(n) < 10 ? 2 : 0 }).format(n);
+// Keep the decimals a published figure carries: 2 below 10, 1 below 100, none from 100 up (so 25.4 stays 25.4 and 1,239 stays 1,239).
+const nf = (n: number) => new Intl.NumberFormat('en-IE', { maximumFractionDigits: Math.abs(n) < 10 ? 2 : Math.abs(n) < 100 ? 1 : 0 }).format(n);
 
 /** "1,500 – 2,100 EUR/month (central 1,800)" or "1,800 EUR/month". Always shows the unit; ranges stay ranges. */
 export function formatValue(dp: Pick<DataPoint, 'value' | 'range' | 'unit'>): string {

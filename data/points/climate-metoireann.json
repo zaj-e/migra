@@ -1,0 +1,364 @@
+{
+  "datapoints": [
+    {
+      "id": "temp-mean-ie-cork",
+      "criterion": "climate",
+      "metric": "temp-mean",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 5.7,
+        "central": 10.0,
+        "high": 15.2
+      },
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Annual mean temperature (central) with the coldest and warmest monthly means as the low and high: the range is the seasonal swing, not uncertainty. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "temp-daily-max-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "temp-daily-max-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 13.0,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean daily maximum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "temp-daily-min-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "temp-daily-min-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 7.0,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean daily minimum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "frost-days-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "frost-days-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 14.5,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean number of days with air frost per year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-total-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "rain-total-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 1239.0,
+      "unit": "mm/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean annual rainfall total. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-days-02mm-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "rain-days-02mm-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 218.2,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean number of days a year with at least 0.2 mm of rain (Met Éireann's 'rain day'). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-days-5mm-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "rain-days-5mm-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 79.7,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean number of days a year with at least 5 mm of rain (a clearly wet day). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "sunshine-hours-per-day-annual-ie-cork",
+      "criterion": "climate",
+      "metric": "sunshine-hours-per-day-annual",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "value": 4.0,
+      "unit": "hours/day",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Cork Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_cork_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Cork Airport station. Mean daily hours of bright sunshine, whole year, as published (multiply by 365 for a yearly total). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "temp-mean-ie-dublin",
+      "criterion": "climate",
+      "metric": "temp-mean",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 5.2,
+        "central": 9.7,
+        "high": 15.4
+      },
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Annual mean temperature (central) with the coldest and warmest monthly means as the low and high: the range is the seasonal swing, not uncertainty. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "temp-daily-max-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "temp-daily-max-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 13.3,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean daily maximum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "temp-daily-min-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "temp-daily-min-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 6.1,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean daily minimum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "frost-days-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "frost-days-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 35.0,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean number of days with air frost per year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-total-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "rain-total-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 772.5,
+      "unit": "mm/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean annual rainfall total. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-days-02mm-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "rain-days-02mm-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 199.6,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean number of days a year with at least 0.2 mm of rain (Met Éireann's 'rain day'). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "rain-days-5mm-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "rain-days-5mm-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 48.8,
+      "unit": "days/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean number of days a year with at least 5 mm of rain (a clearly wet day). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    },
+    {
+      "id": "sunshine-hours-per-day-annual-ie-dublin",
+      "criterion": "climate",
+      "metric": "sunshine-hours-per-day-annual",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "value": 4.0,
+      "unit": "hours/day",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "Met Éireann (Irish Meteorological Service)",
+        "title": "Dublin Airport 1991-2020 averages",
+        "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+        "kind": "official",
+        "reuse_terms": "Met Éireann climate averages: public sector information, cite Met Éireann (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Dublin Airport station. Mean daily hours of bright sunshine, whole year, as published (multiply by 365 for a yearly total). A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Same figures as the WMO normals archive for this station (cross-checked)."
+    }
+  ]
+}

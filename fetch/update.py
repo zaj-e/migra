@@ -15,13 +15,14 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-import bcrp, cso, ecb, hiringlab  # noqa: E402
+import bcrp, cso, ecb, hiringlab, metoireann, worldbank_homicide, wmo_normals  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # name -> (function, output file stem under data/points/)
 FETCHERS = {
     "bcrp": (bcrp.fetch, "housing-bcrp"), "cso": (cso.fetch, "housing-cso"), "ecb": (ecb.fetch, "housing-ecb"),
     "cso_ict": (cso.ict_sector, "work-cso"), "hiringlab": (hiringlab.fetch, "work-hiringlab"),
+    "metoireann": (metoireann.fetch, "climate-metoireann"), "wmo": (wmo_normals.fetch, "climate-wmo"), "homicide": (worldbank_homicide.fetch, "safety-worldbank"),
 }
 
 

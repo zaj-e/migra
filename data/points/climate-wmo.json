@@ -1,0 +1,70 @@
+{
+  "datapoints": [
+    {
+      "id": "temp-daily-max-annual-pe-lima-nana",
+      "criterion": "climate",
+      "metric": "temp-daily-max-annual",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "value": 24.4,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "SENAMHI (Peru), as submitted to the WMO and archived by NOAA NCEI",
+        "title": "WMO Climatological Standard Normals 1991-2020, station Ñaña (WMO 00074501)",
+        "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TMAX.csv",
+        "kind": "official",
+        "reuse_terms": "WMO normals as archived by NOAA NCEI: see the archive's readme for terms (not separately reviewed); cite SENAMHI (Peru) via WMO/NCEI."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Ñaña station, Lima. Mean daily maximum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Ñaña station (Lurigancho-Chosica, eastern Lima) at 543 m elevation, in the foothills inland from the coast: it is the only Lima-area station in the archive. Coastal districts such as Miraflores or Barranco are at sea level and may differ; no source was found for them. Only maximum and minimum temperature and rainfall are published for it: no mean temperature, rain days or sunshine."
+    },
+    {
+      "id": "temp-daily-min-annual-pe-lima-nana",
+      "criterion": "climate",
+      "metric": "temp-daily-min-annual",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "value": 14.91,
+      "unit": "°C",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "SENAMHI (Peru), as submitted to the WMO and archived by NOAA NCEI",
+        "title": "WMO Climatological Standard Normals 1991-2020, station Ñaña (WMO 00074501)",
+        "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TMAX.csv",
+        "kind": "official",
+        "reuse_terms": "WMO normals as archived by NOAA NCEI: see the archive's readme for terms (not separately reviewed); cite SENAMHI (Peru) via WMO/NCEI."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Ñaña station, Lima. Mean daily minimum temperature, whole year. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Ñaña station (Lurigancho-Chosica, eastern Lima) at 543 m elevation, in the foothills inland from the coast: it is the only Lima-area station in the archive. Coastal districts such as Miraflores or Barranco are at sea level and may differ; no source was found for them. Only maximum and minimum temperature and rainfall are published for it: no mean temperature, rain days or sunshine."
+    },
+    {
+      "id": "rain-total-annual-pe-lima-nana",
+      "criterion": "climate",
+      "metric": "rain-total-annual",
+      "place": {
+        "id": "pe-lima-metro",
+        "level": "city"
+      },
+      "value": 5.5,
+      "unit": "mm/year",
+      "period": "1991-2020 climate normal",
+      "period_end": "2020-12-31",
+      "source": {
+        "publisher": "SENAMHI (Peru), as submitted to the WMO and archived by NOAA NCEI",
+        "title": "WMO Climatological Standard Normals 1991-2020, station Ñaña (WMO 00074501)",
+        "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TMAX.csv",
+        "kind": "official",
+        "reuse_terms": "WMO normals as archived by NOAA NCEI: see the archive's readme for terms (not separately reviewed); cite SENAMHI (Peru) via WMO/NCEI."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Ñaña station, Lima. Mean annual rainfall total. A climate normal is the average over 1991 to 2020, not a forecast and not this year's weather; recent years have been warmer in many places. It describes one weather station, which may differ from other parts of the same city or county (altitude, coast, urban heat). Ñaña station (Lurigancho-Chosica, eastern Lima) at 543 m elevation, in the foothills inland from the coast: it is the only Lima-area station in the archive. Coastal districts such as Miraflores or Barranco are at sea level and may differ; no source was found for them. Only maximum and minimum temperature and rainfall are published for it: no mean temperature, rain days or sunshine."
+    }
+  ]
+}
