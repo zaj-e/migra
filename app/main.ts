@@ -1,25 +1,18 @@
-import { criteria, dataPoints, metrics, places, rules } from './data';
-import { broaderLevelNote, formatValue } from './format';
-import { ACTIVE_CRITERIA, buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
+import { criteria, dataPoints, places, rules } from './data';
+import { h } from './dom';
+import { mountMoney } from './money-panel';
+import { buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
 import { deleteAllMyData, loadSnapshots, loadState, saveSnapshots, saveState } from './storage';
-import { isStale, oldestRetrieved, pointFreshnessMonths, ruleFreshnessMonths } from '../engine/freshness';
+import { oldestRetrieved } from '../engine/freshness';
 import { placeIdsFor } from '../engine/places';
-import type { DataPoint, Place, Rule } from '../engine/types';
+import type { DataPoint, Rule } from '../engine/types';
 
-// All text goes through textContent / createTextNode: data files can never inject markup.
-function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: { class?: string; text?: string } = {}, ...kids: (Node | string)[]): HTMLElementTagNameMap[K] {
-  const el = document.createElement(tag);
-  if (props.class) el.className = props.class;
-  if (props.text !== undefined) el.textContent = props.text;
-  for (const k of kids) el.append(typeof k === 'string' ? document.createTextNode(k) : k);
-  return el;
-}
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
+const PHASE1 = criteria.filter((c) => c.phase === 1).map((c) => c.id);
 let state: State = loadState(places);
 let snapshots: Snapshot[] = loadSnapshots(places);
 const today = new Date().toISOString().slice(0, 10);
-const placeById = (id: string): Place => places.find((p) => p.id === id) as Place;
 
 function persist() { saveState(state); saveSnapshots(snapshots); }
 function say(msg: string) { $('status').textContent = msg; }
@@ -27,7 +20,7 @@ function say(msg: string) { $('status').textContent = msg; }
 /** Data the active criteria use for the two selected places (own level and broader levels only). */
 function relevant(): { points: DataPoint[]; rules: Rule[] } {
   const ids = new Set([...placeIdsFor(places, state.selection.lima), ...placeIdsFor(places, state.selection.ireland)]);
-  const on = (c: string) => state.criteria[c] === true;
+  const on = (c: string) => PHASE1.includes(c);
   return {
     points: dataPoints.filter((d) => on(d.criterion) && ids.has(d.place.id)),
     rules: rules.filter((r) => on(r.criterion) && ids.has(r.place)),
@@ -53,73 +46,25 @@ function renderPickers() {
   fill($('pick-lima'), 'PE', state.selection.lima);
   fill($('pick-ireland'), 'IE', state.selection.ireland);
 
-  const box = $('criteria-toggles');
-  box.replaceChildren(h('legend', { text: 'Criteria' }));
-  for (const id of ACTIVE_CRITERIA) {
-    const c = criteria.find((x) => x.id === id)!;
-    const cb = h('input'); cb.type = 'checkbox'; cb.checked = state.criteria[id] !== false;
-    cb.addEventListener('change', () => { state.criteria[id] = cb.checked; persist(); render(); });
-    box.append(h('label', {}, cb, c.label));
-  }
-  const later = criteria.filter((c) => c.phase > 1).map((c) => c.label).join(', ');
-  box.append(h('span', { class: 'muted', text: `Planned, not built yet: ${later}.` }));
-}
-
-function pointItem(dp: DataPoint, selectedId: string): HTMLElement {
-  const metric = metrics.find((m) => m.id === dp.metric);
-  const li = h('li');
-  const btn = h('button', { class: 'num', text: formatValue(dp) });
-  btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
-  li.append(h('span', { text: `${metric?.label ?? dp.metric}: ` }), btn);
-  const note = broaderLevelNote(dp.place.id, selectedId, places);
-  if (note) li.append(h('span', { class: 'badge', text: note }));
-  const months = pointFreshnessMonths(dp, metrics);
-  if (months !== null && isStale(dp.retrieved_on, months, today)) li.append(h('span', { class: 'badge stale', text: 'stale' }));
-
-  const detail = h('dl', { class: 'detail' });
-  detail.hidden = true;
-  const row = (k: string, v: string) => detail.append(h('dt', { text: k }), h('dd', { text: v }));
-  row('Source', `${dp.source.publisher} — ${dp.source.title} (${dp.source.kind})`);
-  row('Link', dp.source.url);
-  row('Period', dp.period);
-  row('Retrieved on', dp.retrieved_on);
-  row('Published for', `${placeById(dp.place.id)?.name ?? dp.place.id} (${dp.place.level})`);
-  row('Notes', dp.notes);
-  row('Reuse terms', dp.source.reuse_terms);
-  for (const c of dp.conflicts ?? []) {
-    row('Conflicting source', `${formatValue({ value: c.value, range: c.range, unit: dp.unit })} — ${c.source.publisher}: ${c.source.title} (${c.source.url}). ${c.note}`);
-  }
-  btn.addEventListener('click', () => { detail.hidden = !detail.hidden; btn.setAttribute('aria-expanded', String(!detail.hidden)); });
-  li.append(detail);
-  return li;
 }
 
 function renderPanels() {
   const main = $('panels');
   main.replaceChildren();
-  const sides = [
-    { label: 'Lima', id: state.selection.lima },
-    { label: 'Ireland', id: state.selection.ireland },
-  ];
-  for (const cid of ACTIVE_CRITERIA) {
-    if (state.criteria[cid] === false) continue;
+  for (const cid of PHASE1) {
     const crit = criteria.find((c) => c.id === cid)!;
-    const mine = (id: string) => dataPoints.filter((d) => d.criterion === cid && placeIdsFor(places, id).includes(d.place.id));
-    const all = sides.flatMap((s) => mine(s.id));
-    const asOf = oldestRetrieved(all);
     const section = h('section', { class: 'panel' });
+    const rs = rules.filter((r) => r.criterion === cid);
+    const pts = dataPoints.filter((d) => d.criterion === cid);
+    const asOf = oldestRetrieved([...rs, ...pts]);
     section.append(h('header', {}, h('h2', { text: crit.label }), h('span', { class: 'muted', text: asOf ? `Data as of ${asOf}` : 'No data yet' })));
-    if (crit.description) section.append(h('p', { class: 'muted', text: crit.description }));
-    const cols = h('div', { class: 'cols' });
-    for (const s of sides) {
-      const col = h('div');
-      col.append(h('h3', { text: `${s.label}: ${placeById(s.id).name}` }));
-      const pts = mine(s.id);
-      if (!pts.length) col.append(h('p', { class: 'muted', text: crit.implemented ? 'No sourced figure for this place or a broader level.' : 'Not built yet. This panel will fill in a later milestone.' }));
-      else { const ul = h('ul', { class: 'points' }); pts.forEach((p) => ul.append(pointItem(p, s.id))); col.append(ul); }
-      cols.append(col);
+    if (cid === 'money') {
+      const host = h('div');
+      section.append(host);
+      mountMoney(host, { state, persist, today });
+    } else {
+      section.append(h('p', { class: 'muted', text: `${crit.description ?? ''} Built in a later milestone; no figures are shown until each one has a source.` }));
     }
-    section.append(cols);
     main.append(section);
   }
 }

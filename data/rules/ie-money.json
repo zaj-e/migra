@@ -1,0 +1,281 @@
+{
+  "rules": [
+    {
+      "id": "ie-income-tax-bands-2026",
+      "criterion": "money",
+      "kind": "income_tax_bands",
+      "series": "ie-income-tax-bands",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "parameters": {
+        "filing": "single",
+        "standard_rate_band": 44000,
+        "standard_rate": 0.2,
+        "higher_rate": 0.4
+      },
+      "source": {
+        "publisher": "Revenue (Ireland)",
+        "title": "Calculating your Income Tax: tax rate bands",
+        "url": "https://www.revenue.ie/en/jobs-and-pensions/calculating-your-income-tax/tax-rate-band.aspx",
+        "kind": "rule",
+        "reuse_terms": "Public sector information published by Revenue; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Single person standard rate band EUR 44,000 at 20%, balance at 40% (Revenue worked example for 2026). Applies to a single person with one PAYE income only; other household types are not modelled (the engine returns unknown)."
+    },
+    {
+      "id": "ie-income-tax-bands-2027",
+      "criterion": "money",
+      "kind": "income_tax_bands",
+      "series": "ie-income-tax-bands",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "parameters": {
+        "filing": "single",
+        "standard_rate_band": 46500,
+        "standard_rate": 0.2,
+        "higher_rate": 0.4,
+        "status": "announced"
+      },
+      "source": {
+        "publisher": "Department of Finance (Ireland)",
+        "title": "Budget 2027: Tax Policy Changes",
+        "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+        "kind": "official",
+        "reuse_terms": "Public sector information published by the Department of Finance; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Announced in Budget 2027: single standard rate cut-off rises from EUR 44,000 to EUR 46,500 from 1 January 2027. Legislated by Finance (No. 2) Bill 2026; enactment not confirmed on the retrieval date. Applies to a single person with one PAYE income only; other household types are not modelled (the engine returns unknown)."
+    },
+    {
+      "id": "ie-tax-credits-2026",
+      "criterion": "money",
+      "kind": "tax_credits",
+      "series": "ie-tax-credits",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "parameters": {
+        "personal": 2000,
+        "employee_max": 2000,
+        "employee_cap_rate": 0.2
+      },
+      "source": {
+        "publisher": "Revenue (Ireland)",
+        "title": "Personal Tax Credit",
+        "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/marital-and-civil-status/personal-tax-credit/index.aspx",
+        "kind": "rule",
+        "reuse_terms": "Public sector information published by Revenue; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Personal credit EUR 2,000 (single). Employee Tax Credit max EUR 2,000, capped at 20% of PAYE income below EUR 10,000 (Revenue Employee Tax Credit page, also cited). Credits are not refundable. Applies to a single person with one PAYE income only; other household types are not modelled (the engine returns unknown).",
+      "conflicts": [
+        {
+          "value": 2000,
+          "source": {
+            "publisher": "Revenue (Ireland)",
+            "title": "Employee Tax Credit",
+            "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/employee-tax-credit/index.aspx",
+            "kind": "rule",
+            "reuse_terms": "Public sector information published by Revenue; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Revenue Employee Tax Credit page confirms max EUR 2,000 for 2026 and the 20% cap below EUR 10,000 of PAYE income. Agrees."
+        }
+      ]
+    },
+    {
+      "id": "ie-tax-credits-2027",
+      "criterion": "money",
+      "kind": "tax_credits",
+      "series": "ie-tax-credits",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "parameters": {
+        "personal": 2125,
+        "employee_max": 2125,
+        "employee_cap_rate": 0.2,
+        "status": "announced"
+      },
+      "source": {
+        "publisher": "Department of Finance (Ireland)",
+        "title": "Budget 2027: Tax Policy Changes",
+        "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+        "kind": "official",
+        "reuse_terms": "Public sector information published by the Department of Finance; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Announced in Budget 2027: Personal and Employee credits each rise by EUR 125 to EUR 2,125 from 1 January 2027; Finance (No. 2) Bill 2026, enactment not confirmed. The 20% cap rate below EUR 10,000 is assumed unchanged (Budget 2027 text does not change it). Applies to a single person with one PAYE income only; other household types are not modelled (the engine returns unknown)."
+    },
+    {
+      "id": "ie-usc-2026",
+      "criterion": "money",
+      "kind": "usc_bands",
+      "series": "ie-usc",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "parameters": {
+        "exemption_threshold": 13000,
+        "bands": [
+          {
+            "up_to": 12012,
+            "rate": 0.005
+          },
+          {
+            "up_to": 28700,
+            "rate": 0.02
+          },
+          {
+            "up_to": 70044,
+            "rate": 0.03
+          },
+          {
+            "up_to": null,
+            "rate": 0.08
+          }
+        ]
+      },
+      "source": {
+        "publisher": "Revenue (Ireland)",
+        "title": "Standard rates and thresholds of USC",
+        "url": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+        "kind": "rule",
+        "reuse_terms": "Public sector information published by Revenue; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Standard USC rates for 2026. Income up to EUR 13,000 is exempt. Reduced rates (age 70+ or full medical card, income up to EUR 60,000) are NOT modelled. 3% surcharge on non-PAYE income over EUR 100,000 does not apply to employees."
+    },
+    {
+      "id": "ie-usc-2027",
+      "criterion": "money",
+      "kind": "usc_bands",
+      "series": "ie-usc",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "parameters": {
+        "exemption_threshold": 13000,
+        "bands": [
+          {
+            "up_to": 12012,
+            "rate": 0.005
+          },
+          {
+            "up_to": 30300,
+            "rate": 0.02
+          },
+          {
+            "up_to": 70044,
+            "rate": 0.03
+          },
+          {
+            "up_to": null,
+            "rate": 0.08
+          }
+        ],
+        "status": "announced"
+      },
+      "source": {
+        "publisher": "Department of Finance (Ireland)",
+        "title": "Budget 2027: Tax Policy Changes",
+        "url": "https://assets.gov.ie/static/documents/c6792805/20261012_Budget_2027_Tax_Policy_Changes_Book.pdf",
+        "kind": "official",
+        "reuse_terms": "Public sector information published by the Department of Finance; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Announced in Budget 2027: the 2% band ceiling rises from EUR 28,700 to EUR 30,300 from 1 January 2027; Finance (No. 2) Bill 2026, enactment not confirmed."
+    },
+    {
+      "id": "ie-prsi-class-a-2026-pre-oct",
+      "criterion": "money",
+      "kind": "prsi",
+      "series": "ie-prsi-class-a",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-09-30",
+      "parameters": {
+        "rate": 0.042,
+        "weekly_exempt_up_to": 352,
+        "credit_max_weekly": 12,
+        "credit_band_upper_weekly": 424,
+        "credit_taper_divisor": 6
+      },
+      "source": {
+        "publisher": "Department of Social Protection (Ireland)",
+        "title": "PRSI 2026 Contribution Rates and User Guide (January 2026)",
+        "url": "https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf",
+        "kind": "rule",
+        "reuse_terms": "Public sector information published by the Department of Social Protection; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Class A employee PRSI 4.2% until 30 Sep 2026. No PRSI charged if weekly earnings are EUR 352 or less; if more, charged on all earnings, less a tapering credit (max EUR 12/week at EUR 352.01, reduced by one sixth of earnings above EUR 352.01, nil above EUR 424/week). Class A assumed (most employees)."
+    },
+    {
+      "id": "ie-prsi-class-a-2026-oct",
+      "criterion": "money",
+      "kind": "prsi",
+      "series": "ie-prsi-class-a",
+      "place": "ie",
+      "applies_to": [
+        "ie-resident-employee"
+      ],
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "parameters": {
+        "rate": 0.0435,
+        "weekly_exempt_up_to": 352,
+        "credit_max_weekly": 12,
+        "credit_band_upper_weekly": 424,
+        "credit_taper_divisor": 6
+      },
+      "source": {
+        "publisher": "Department of Social Protection (Ireland)",
+        "title": "PRSI rates effective from 1 October 2026 (mid-year advance notice, June 2026)",
+        "url": "https://assets.gov.ie/static/documents/64de05a7/20260623_20250620_Mid_Year_Advance_Notice_-_June_2026_final.pdf_FINAL_3.pdf",
+        "kind": "rule",
+        "reuse_terms": "Public sector information published by the Department of Social Protection; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Class A employee PRSI rises by 0.15 points to 4.35% from 1 October 2026. Open-ended: later changes are not known. Thresholds and credit unchanged (DSP June 2026 notice).",
+      "conflicts": [
+        {
+          "value": 0.0435,
+          "source": {
+            "publisher": "Department of Social Protection (Ireland)",
+            "title": "PRSI 2026 Contribution Rates and User Guide (January 2026)",
+            "url": "https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf",
+            "kind": "rule",
+            "reuse_terms": "Public sector information published by the Department of Social Protection; figures cited with link, no text copied (reuse terms not separately reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "DSP January 2026 PRSI guide also states 4.2% until 30 Sep 2026 and 4.35% from 1 Oct 2026. Agrees."
+        }
+      ]
+    }
+  ]
+}

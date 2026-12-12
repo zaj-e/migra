@@ -22,12 +22,12 @@ export interface Metric {
 export interface DataPoint {
   id: string; criterion: string; metric: string; place: { id: string; level: Level };
   value?: number; range?: Range; unit: string; currency?: string; period: string;
-  source: Source; retrieved_on: string; notes: string; conflicts?: Conflict[];
+  source: Source; retrieved_on: string; notes: string; conflicts?: Conflict[]; verification?: 'verified' | 'unverified';
 }
 export interface Rule {
   id: string; criterion: string; kind: string; series: string; place: string; applies_to: string[];
   effective_from: string; effective_to: string | null; freshness_months?: number;
-  parameters: Record<string, unknown>; source: Source; retrieved_on: string; notes: string; conflicts?: Conflict[];
+  parameters: Record<string, unknown>; source: Source; retrieved_on: string; notes: string; conflicts?: Conflict[]; verification?: 'verified' | 'unverified';
 }
 
 /** Result of any calculation that may lack a rule: never a guess. */

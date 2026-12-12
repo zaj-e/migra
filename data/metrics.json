@@ -1,4 +1,64 @@
 {
-  "$schema": "schema/registries.schema.json#/$defs/metrics",
-  "metrics": []
+  "metrics": [
+    {
+      "id": "fx-pen-per-usd",
+      "criterion": "money",
+      "label": "Exchange rate, PEN per USD (interbank, sell)",
+      "unit": "PEN/USD",
+      "currency_required": false,
+      "freshness_months": 1,
+      "plausible": {
+        "min": 2,
+        "max": 6
+      }
+    },
+    {
+      "id": "fx-usd-per-eur",
+      "criterion": "money",
+      "label": "Exchange rate, USD per EUR (ECB reference)",
+      "unit": "USD/EUR",
+      "currency_required": false,
+      "freshness_months": 1,
+      "plausible": {
+        "min": 0.7,
+        "max": 1.6
+      }
+    },
+    {
+      "id": "fx-pen-per-eur",
+      "criterion": "money",
+      "label": "Exchange rate, PEN per EUR (BCRP direct euro series, sell)",
+      "unit": "PEN/EUR",
+      "currency_required": false,
+      "freshness_months": 1,
+      "plausible": {
+        "min": 2.5,
+        "max": 6
+      }
+    },
+    {
+      "id": "ppp-households-lcu-per-intl-usd",
+      "criterion": "money",
+      "label": "PPP conversion factor, household consumption",
+      "unit": "LCU per international $",
+      "currency_required": false,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 0.1,
+        "max": 50
+      }
+    },
+    {
+      "id": "fx-official-lcu-per-usd",
+      "criterion": "money",
+      "label": "Official exchange rate, annual average",
+      "unit": "LCU per US$",
+      "currency_required": false,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 0.1,
+        "max": 50
+      }
+    }
+  ]
 }

@@ -4,31 +4,104 @@
   "title": "Rule file (data/rules/*.json): tax bands, credits, contributions, lending limits, permit thresholds",
   "type": "object",
   "additionalProperties": false,
-  "required": ["rules"],
+  "required": [
+    "rules"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } }
+    "$schema": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rule"
+      }
+    }
   },
   "$defs": {
     "rule": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "criterion", "kind", "series", "place", "applies_to", "effective_from", "effective_to", "parameters", "source", "retrieved_on", "notes"],
+      "required": [
+        "id",
+        "criterion",
+        "kind",
+        "series",
+        "place",
+        "applies_to",
+        "effective_from",
+        "effective_to",
+        "parameters",
+        "source",
+        "retrieved_on",
+        "notes"
+      ],
       "properties": {
-        "id": { "$ref": "common.schema.json#/$defs/id" },
-        "criterion": { "$ref": "common.schema.json#/$defs/id" },
-        "kind": { "type": "string", "minLength": 3 },
-        "series": { "$ref": "common.schema.json#/$defs/id", "description": "Rules in the same series for the same person type must not have overlapping effective dates." },
-        "place": { "$ref": "common.schema.json#/$defs/id" },
-        "applies_to": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/id" } },
-        "effective_from": { "$ref": "common.schema.json#/$defs/date" },
-        "effective_to": { "oneOf": [{ "$ref": "common.schema.json#/$defs/date" }, { "type": "null" }] },
-        "freshness_months": { "type": "integer", "minimum": 1 },
-        "parameters": { "type": "object" },
-        "source": { "$ref": "common.schema.json#/$defs/source" },
-        "retrieved_on": { "$ref": "common.schema.json#/$defs/date" },
-        "notes": { "type": "string", "minLength": 3 },
-        "conflicts": { "$ref": "common.schema.json#/$defs/conflicts" }
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "criterion": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 3
+        },
+        "series": {
+          "$ref": "common.schema.json#/$defs/id",
+          "description": "Rules in the same series for the same person type must not have overlapping effective dates."
+        },
+        "place": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "applies_to": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "effective_from": {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        "effective_to": {
+          "oneOf": [
+            {
+              "$ref": "common.schema.json#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "freshness_months": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "retrieved_on": {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 3
+        },
+        "conflicts": {
+          "$ref": "common.schema.json#/$defs/conflicts"
+        },
+        "verification": {
+          "enum": [
+            "verified",
+            "unverified"
+          ],
+          "description": "'unverified' = figure read from a search extract or secondary copy, not on the publisher's own page. Shown as a badge in the UI. Absent = verified on the publisher's page."
+        }
       }
     }
   }

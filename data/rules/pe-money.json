@@ -1,0 +1,205 @@
+{
+  "rules": [
+    {
+      "id": "pe-uit-2026",
+      "criterion": "money",
+      "kind": "uit",
+      "series": "pe-uit",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee",
+        "pe-mortgage-applicant"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "parameters": {
+        "value_pen": 5500
+      },
+      "source": {
+        "publisher": "SUNAT (Peru)",
+        "title": "Valores de la UIT",
+        "url": "https://www.sunat.gob.pe/indicestasas/uit.html",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "UIT (Unidad Impositiva Tributaria) 2026 = S/ 5,500 per D.S. 301-2025-EF (SUNAT table). UIT 2027 is not yet published, so Peru results for 2027 are unknown."
+    },
+    {
+      "id": "pe-quinta-categoria-scale",
+      "criterion": "money",
+      "kind": "income_tax_scale_uit",
+      "series": "pe-income-tax-fifth-category",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2015-01-01",
+      "effective_to": null,
+      "parameters": {
+        "fixed_deduction_uit": 7,
+        "brackets": [
+          {
+            "up_to_uit": 5,
+            "rate": 0.08
+          },
+          {
+            "up_to_uit": 20,
+            "rate": 0.14
+          },
+          {
+            "up_to_uit": 35,
+            "rate": 0.17
+          },
+          {
+            "up_to_uit": 45,
+            "rate": 0.2
+          },
+          {
+            "up_to_uit": null,
+            "rate": 0.3
+          }
+        ]
+      },
+      "source": {
+        "publisher": "SUNAT (Peru), via gob.pe",
+        "title": "Calcular el impuesto a la renta de quinta categoría",
+        "url": "https://www.gob.pe/7319-superintendencia-nacional-de-aduanas-y-de-administracion-tributaria-calcular-el-impuesto-de-quinta-categoria",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Fifth-category (dependent work) income tax: deduct 7 UIT from annual income, then progressive rates 8/14/17/20/30% by UIT bands. SUNAT states the rates apply from tax year 2015. The additional deduction of up to 3 UIT (rent, fees, health, with receipts) is NOT modelled, so tax here is slightly overstated for people who claim it. Example text on the SUNAT page uses 2024 figures; the scale itself is the one in force."
+    },
+    {
+      "id": "pe-onp-rate",
+      "criterion": "money",
+      "kind": "pension_contribution",
+      "series": "pe-pension-onp",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "parameters": {
+        "rate": 0.13
+      },
+      "source": {
+        "publisher": "SUNAT (Peru)",
+        "title": "Tasa y cálculo del aporte al SNP - ONP",
+        "url": "https://orientacion.sunat.gob.pe/08-tasa-y-calculo-del-aporte-al-snp-onp",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "ONP (public system) employee contribution: 13% of monthly remuneration, no cap (SUNAT guidance; Ley 26504 fixed 13% from 1997 per ONP unified regulation)."
+    },
+    {
+      "id": "pe-afp-contributions-2026",
+      "criterion": "money",
+      "kind": "pension_contribution",
+      "series": "pe-pension-afp",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "parameters": {
+        "contribution": 0.1,
+        "insurance_premium": 0.0137,
+        "max_insurable_remuneration_pen": 12672.65,
+        "commission_on_flow": {
+          "habitat": 0.0147,
+          "integra": 0.0155,
+          "prima": 0.016,
+          "profuturo": 0.0169
+        }
+      },
+      "source": {
+        "publisher": "SBS (Peru)",
+        "title": "Comisiones y prima de seguro del SPP",
+        "url": "https://www.sbs.gob.pe/app/spp/empleadores/comisiones_spp/paginas/comision_prima.aspx",
+        "kind": "official",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "AFP (private system) employee costs: 10% mandatory contribution to own account + insurance premium (capped at the maximum insurable remuneration) + flow commission that differs by AFP. UNVERIFIED: the SBS page could not be read directly from this environment; values come from search-engine extracts of the SBS table (Habitat 1.47%, Integra 1.55%, Prima 1.60%) and secondary sites citing SBS (Profuturo 1.69%; premium 1.37%). Check the SBS page before relying on them. The annual commission on balance is not modelled.",
+      "freshness_months": 3,
+      "conflicts": [
+        {
+          "value": 12598.91,
+          "source": {
+            "publisher": "Secondary site citing SBS",
+            "title": "AFP rates guide (April-June 2026 accrual)",
+            "url": "https://modelo.pe/blog/afp-porcentaje-de-descuento-2026-peru/",
+            "kind": "secondary",
+            "reuse_terms": "Not reviewed."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Maximum insurable remuneration of S/ 12,598.91 for April-June 2026; the SBS extract showed S/ 12,672.65. The cap only affects premium for salaries above ~S/ 12,600."
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "pe-gratificaciones",
+      "criterion": "money",
+      "kind": "gratification",
+      "series": "pe-gratificaciones",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "2002-01-01",
+      "effective_to": null,
+      "parameters": {
+        "per_year": 2,
+        "months_of_salary_each": 1,
+        "extraordinary_bonus_rate": 0.09,
+        "extraordinary_bonus_rate_eps": 0.0675,
+        "pension_deduction_on_gratification": false
+      },
+      "source": {
+        "publisher": "MTPE / gob.pe (Peru)",
+        "title": "Gratificaciones por Fiestas Patrias y Navidad en el régimen laboral general (guide)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3321103/guia_gratificaciones.pdf",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "General private regime: two gratificaciones per year (July and December), each one monthly remuneration, plus an extraordinary bonus equal to the employer EsSalud contribution (9%, or 6.75% if the worker is in an EPS). Gratificaciones carry no AFP/ONP deduction (they are taxed as fifth-category income). Applies to full-year employees in the general regime; part-year and special regimes are not modelled."
+    },
+    {
+      "id": "pe-cts",
+      "criterion": "money",
+      "kind": "cts",
+      "series": "pe-cts",
+      "place": "pe",
+      "applies_to": [
+        "pe-resident-employee"
+      ],
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "parameters": {
+        "deposits_per_year": 2,
+        "deposit_months": [
+          "05",
+          "11"
+        ],
+        "gratification_fraction_in_base": 0.1666666667
+      },
+      "source": {
+        "publisher": "MTPE / gob.pe (Peru)",
+        "title": "TUO de la Ley de Compensación por Tiempo de Servicios, D.S. 001-97-TR",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/229267/TUO_Compensacion_por_Tiempo_de_Servicios_-_D.S_001-97-TR.pdf?v=1542374771",
+        "kind": "rule",
+        "reuse_terms": "Peruvian public-sector publication; figures cited with link, no text copied (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "CTS is paid by the employer into a bank deposit in May and November: one twelfth of the computable remuneration per full month in the semester, where gratificaciones count at one sixth. Annual CTS = monthly salary + one sixth of one gratification. It is not take-home cash. Its income-tax treatment and withdrawal rules are not modelled (unverified).",
+      "verification": "unverified"
+    }
+  ]
+}

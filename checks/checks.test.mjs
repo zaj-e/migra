@@ -29,6 +29,7 @@ const write = (rel, obj) => {
 beforeEach(() => {
   root = fs.mkdtempSync(path.join(os.tmpdir(), 'pc-'));
   fs.cpSync(path.join(realRoot, 'data'), path.join(root, 'data'), { recursive: true });
+  for (const d of ['points', 'rules']) { fs.rmSync(path.join(root, 'data', d), { recursive: true, force: true }); fs.mkdirSync(path.join(root, 'data', d)); }
   write('data/metrics.json', { metrics: [{ id: 'rent-1bed', criterion: 'housing', label: 'Rent, 1-bed', unit: 'EUR/month', currency_required: true, freshness_months: 3, plausible: { min: 200, max: 6000 } }] });
 });
 

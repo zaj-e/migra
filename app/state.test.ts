@@ -21,7 +21,6 @@ describe('state export/import', () => {
   it('rejects wrong places, wrong countries, bad types and foreign files', () => {
     expect(sanitizeState({ selection: { ireland: 'pe-lima-metro' } }, places).ok).toBe(false);
     expect(sanitizeState({ selection: { lima: 'ie-cork' } }, places).ok).toBe(false); // not selectable
-    expect(sanitizeState({ criteria: { money: 'yes' } }, places).ok).toBe(false);
     expect(sanitizeState({ inputs: { x: { nested: 1 } } }, places).ok).toBe(false);
     expect(sanitizeState({ inputs: { 'Bad Key': 1 } }, places).ok).toBe(false);
     expect(parseImport('{"format":"other"}', places).ok).toBe(false);
@@ -34,6 +33,6 @@ describe('state export/import', () => {
   });
   it('drops unknown top-level keys', () => {
     const r = sanitizeState({ selection: {}, evil: 1 }, places);
-    expect(r.ok && Object.keys(r.value)).toEqual(['selection', 'criteria', 'inputs']);
+    expect(r.ok && Object.keys(r.value)).toEqual(['selection', 'inputs']);
   });
 });

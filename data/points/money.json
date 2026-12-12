@@ -1,0 +1,151 @@
+{
+  "datapoints": [
+    {
+      "id": "fx-pen-per-usd-bcrp-2026-12-10",
+      "criterion": "money",
+      "metric": "fx-pen-per-usd",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "value": 3.4764,
+      "unit": "PEN/USD",
+      "period": "2026-12-10 (daily)",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "TC Interbancario (S/ por US$) - Venta, series PD04638PD",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-12-10/2026-12-10/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Latest daily observation with data (BCRP shows n.d. for 11 Dec). Rounded from 3.47642857. Used with the ECB rate to build the EUR/PEN cross rate."
+    },
+    {
+      "id": "fx-usd-per-eur-ecb-2026-12-10",
+      "criterion": "money",
+      "metric": "fx-usd-per-eur",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 1.0855,
+      "unit": "USD/EUR",
+      "period": "2026-12-10 (daily)",
+      "source": {
+        "publisher": "European Central Bank",
+        "title": "Euro foreign exchange reference rates: US dollar (EXR.D.USD.EUR.SP00.A)",
+        "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-10&endPeriod=2026-12-10",
+        "kind": "official",
+        "reuse_terms": "ECB statistics: reuse with acknowledgement of the source per the ECB copyright notice (not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "ECB euro reference rate, 10 Dec 2026. Used with the BCRP USD/PEN rate to build the EUR/PEN cross rate."
+    },
+    {
+      "id": "fx-pen-per-eur-bcrp-2026-12-10",
+      "criterion": "money",
+      "metric": "fx-pen-per-eur",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "value": 3.946,
+      "unit": "PEN/EUR",
+      "period": "2026-12-10 (daily)",
+      "source": {
+        "publisher": "Banco Central de Reserva del Perú (BCRPData)",
+        "title": "TC Euro (S/ por Euro) - Venta, series PD04648PD",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04648PD/json/2026-12-10/2026-12-10/ing",
+        "kind": "official",
+        "reuse_terms": "BCRP statistics: cite BCRP as source (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "BCRP direct euro quote. It moved between 3.79 and 4.05 in the preceding three weeks (up to 6% in one day) while USD/PEN moved under 1%, so it is shown as a conflicting figure and the cross rate is the default. Check which rate your bank actually uses."
+    },
+    {
+      "id": "ppp-households-pe-2025",
+      "criterion": "money",
+      "metric": "ppp-households-lcu-per-intl-usd",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "value": 1.92703,
+      "unit": "LCU per international $",
+      "period": "2025 (annual)",
+      "source": {
+        "publisher": "World Bank (International Comparison Program / WDI)",
+        "title": "PPP conversion factor, households and NPISHs final consumption expenditure (LCU per international $), PA.NUS.PRVT.PP",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annual value for 2025. PPP series between International Comparison Program benchmark rounds are extrapolations, not a 2025 price survey; check World Bank metadata. National average over all household consumption (including rent and services): it is NOT a Lima or Cork/Dublin figure and does not describe any specific basket."
+    },
+    {
+      "id": "ppp-households-ie-2025",
+      "criterion": "money",
+      "metric": "ppp-households-lcu-per-intl-usd",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 0.903963,
+      "unit": "LCU per international $",
+      "period": "2025 (annual)",
+      "source": {
+        "publisher": "World Bank (International Comparison Program / WDI)",
+        "title": "PPP conversion factor, households and NPISHs final consumption expenditure (LCU per international $), PA.NUS.PRVT.PP",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annual value for 2025. PPP series between International Comparison Program benchmark rounds are extrapolations, not a 2025 price survey; check World Bank metadata. National average over all household consumption (including rent and services): it is NOT a Lima or Cork/Dublin figure and does not describe any specific basket."
+    },
+    {
+      "id": "fx-official-pe-2025",
+      "criterion": "money",
+      "metric": "fx-official-lcu-per-usd",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "value": 3.56706,
+      "unit": "LCU per US$",
+      "period": "2025 (annual average)",
+      "source": {
+        "publisher": "World Bank (WDI)",
+        "title": "Official exchange rate (LCU per US$, period average), PA.NUS.FCRF",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annual average official rate, used only with the PPP factor above to give a price level relative to the United States."
+    },
+    {
+      "id": "fx-official-ie-2025",
+      "criterion": "money",
+      "metric": "fx-official-lcu-per-usd",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 0.884969,
+      "unit": "LCU per US$",
+      "period": "2025 (annual average)",
+      "source": {
+        "publisher": "World Bank (WDI)",
+        "title": "Official exchange rate (LCU per US$, period average), PA.NUS.FCRF",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IE-PE",
+        "kind": "official",
+        "reuse_terms": "World Bank Open Data: CC BY 4.0 (per World Bank terms of use; not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Annual average official rate (EUR per US$), used only with the PPP factor above."
+    }
+  ]
+}

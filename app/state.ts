@@ -9,7 +9,6 @@ export const EXPORT_SUFFIX = '.placecompare.json';
 export type InputValue = number | string | boolean | null;
 export interface State {
   selection: { lima: string; ireland: string };
-  criteria: Record<string, boolean>;
   /** Personal inputs (salary, savings, age, ...). Filled from Milestone 1. Browser-only. */
   inputs: Record<string, InputValue>;
 }
@@ -18,12 +17,9 @@ export interface ExportFile {
   format: typeof EXPORT_FORMAT; version: typeof EXPORT_VERSION; exported_on: string; state: State; snapshots: Snapshot[];
 }
 
-export const ACTIVE_CRITERIA = ['money', 'housing', 'work'] as const;
-
 export function defaultState(): State {
   return {
     selection: { lima: 'pe-lima-metro', ireland: 'ie-cork-city' },
-    criteria: { money: true, housing: true, work: true },
     inputs: {},
   };
 }
@@ -45,14 +41,6 @@ export function sanitizeState(raw: unknown, places: Place[]): Parsed<State> {
       const p = places.find((x) => x.id === id);
       if (typeof id !== 'string' || !p || !p.selectable || p.country !== country) return { ok: false, error: `invalid ${slot} place` };
       out.selection[slot] = id;
-    }
-  }
-  if (isRecord(raw.criteria)) {
-    for (const k of ACTIVE_CRITERIA) {
-      const v = raw.criteria[k];
-      if (v === undefined) continue;
-      if (typeof v !== 'boolean') return { ok: false, error: `criteria.${k} must be true or false` };
-      out.criteria[k] = v;
     }
   }
   if (isRecord(raw.inputs)) {
