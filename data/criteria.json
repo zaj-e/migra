@@ -1,0 +1,13 @@
+{
+  "$schema": "schema/registries.schema.json#/$defs/criteria",
+  "criteria": [
+    { "id": "money", "label": "Money", "phase": 1, "implemented": false, "description": "Gross to net pay, exchange rate, price level, resulting monthly savings." },
+    { "id": "housing", "label": "Housing", "phase": 1, "implemented": false, "description": "Rent, purchase prices, mortgage rates and limits, deposit, affordability." },
+    { "id": "work", "label": "Work", "phase": 1, "implemented": false, "description": "Role demand, salaries, work-permit rules, hiring trends." },
+    { "id": "healthcare", "label": "Healthcare", "phase": 2, "implemented": false },
+    { "id": "education", "label": "Education", "phase": 2, "implemented": false, "description": "Only shown when the user says they have children." },
+    { "id": "climate", "label": "Climate", "phase": 3, "implemented": false },
+    { "id": "safety", "label": "Safety", "phase": 3, "implemented": false },
+    { "id": "people", "label": "People and society", "phase": 3, "implemented": false, "description": "The user's own ratings and notes; subjective." }
+  ]
+}

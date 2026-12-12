@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lima vs Ireland — compare criterion by criterion</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>Lima vs Ireland</h1>
+      <p class="lede">Compare, criterion by criterion, living in Lima with living in Cork city, Kinsale or Dublin. Every number shows its source. There is no total score and no winner: you decide.</p>
+      <p id="freshness" class="freshness" role="status"></p>
+    </header>
+
+    <section class="pickers" aria-label="Choose places">
+      <label>Lima option <select id="pick-lima"></select></label>
+      <label>Irish option <select id="pick-ireland"></select></label>
+      <fieldset id="criteria-toggles"><legend>Criteria</legend></fieldset>
+    </section>
+
+    <main id="panels"></main>
+
+    <footer class="privacy">
+      <h2>Your data</h2>
+      <p>Anything you type stays in this browser (<code>localStorage</code>, keys starting <code>placecompare:</code>), <strong>unencrypted</strong>, on this device only. Nothing is sent anywhere, and nothing personal is put in the page address. Other sites on the same host name may share this browser storage.</p>
+      <div class="actions">
+        <button id="btn-export" type="button">Export my inputs</button>
+        <label class="filebtn">Import inputs <input id="file-import" type="file" accept=".json,application/json" /></label>
+        <button id="btn-delete" type="button" class="danger">Delete my data on this device</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

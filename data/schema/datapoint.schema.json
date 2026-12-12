@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "datapoint.schema.json",
+  "title": "Data point file (data/points/*.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["datapoints"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "datapoints": { "type": "array", "items": { "$ref": "#/$defs/datapoint" } }
+  },
+  "$defs": {
+    "datapoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "criterion", "metric", "place", "unit", "period", "source", "retrieved_on", "notes"],
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "criterion": { "$ref": "common.schema.json#/$defs/id" },
+        "metric": { "$ref": "common.schema.json#/$defs/id" },
+        "place": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "level"],
+          "properties": {
+            "id": { "$ref": "common.schema.json#/$defs/id" },
+            "level": { "enum": ["country", "region", "city", "town", "zone"] }
+          }
+        },
+        "value": { "type": "number" },
+        "range": { "$ref": "common.schema.json#/$defs/range" },
+        "unit": { "type": "string", "minLength": 1 },
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "period": { "type": "string", "minLength": 3, "description": "What the figure refers to, e.g. 2026-Q3 or 'year to Aug 2026'." },
+        "source": { "$ref": "common.schema.json#/$defs/source" },
+        "retrieved_on": { "$ref": "common.schema.json#/$defs/date" },
+        "notes": { "type": "string", "minLength": 3, "description": "Method, caveats, who the figure applies to." },
+        "conflicts": { "$ref": "common.schema.json#/$defs/conflicts" }
+      },
+      "oneOf": [{ "required": ["value"] }, { "required": ["range"] }]
+    }
+  }
+}

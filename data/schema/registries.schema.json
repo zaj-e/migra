@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "registries.schema.json",
+  "title": "Registries: places, criteria, person types, metrics",
+  "$defs": {
+    "places": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["places"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name", "level", "country", "parent", "selectable"],
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "name": { "type": "string" },
+              "level": { "enum": ["country", "region", "city", "town", "zone"] },
+              "country": { "enum": ["IE", "PE"] },
+              "parent": { "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }] },
+              "selectable": { "type": "boolean", "description": "Offered in the place picker." },
+              "notes": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["criteria"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "label", "phase", "implemented"],
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "label": { "type": "string" },
+              "phase": { "enum": [1, 2, 3] },
+              "implemented": { "type": "boolean" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "personTypes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["person_types"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "person_types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "label", "country", "description"],
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "label": { "type": "string" },
+              "country": { "enum": ["IE", "PE"] },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metrics"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "criterion", "label", "unit", "currency_required", "freshness_months", "plausible"],
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "criterion": { "$ref": "common.schema.json#/$defs/id" },
+              "label": { "type": "string" },
+              "unit": { "type": "string" },
+              "currency_required": { "type": "boolean" },
+              "freshness_months": { "type": "integer", "minimum": 1, "description": "Older than this = stale badge." },
+              "plausible": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["min", "max"],
+                "properties": { "min": { "type": "number" }, "max": { "type": "number" } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

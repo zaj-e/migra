@@ -1,0 +1,12 @@
+{
+  "$schema": "schema/registries.schema.json#/$defs/personTypes",
+  "person_types": [
+    { "id": "ie-resident-employee", "label": "Employee tax-resident in Ireland (PAYE)", "country": "IE", "description": "Employee taxed under PAYE, USC and PRSI Class A." },
+    { "id": "ie-first-time-buyer", "label": "First-time buyer in Ireland", "country": "IE", "description": "Buyer who has never owned a home; central-bank first-time-buyer mortgage measures apply." },
+    { "id": "ie-non-resident", "label": "Non-resident buyer or applicant in Ireland", "country": "IE", "description": "Person not resident in Ireland. Rules for this type must never be applied to permit holders resident in Ireland." },
+    { "id": "ie-stamp1-critical-skills", "label": "Stamp 1 Critical Skills Employment Permit holder", "country": "IE", "description": "Foreign national resident in Ireland on a Critical Skills Employment Permit before reaching Stamp 4." },
+    { "id": "ie-stamp4", "label": "Stamp 4 holder", "country": "IE", "description": "Foreign national with Stamp 4 immigration permission." },
+    { "id": "pe-resident-employee", "label": "Employee resident in Peru (fifth-category income)", "country": "PE", "description": "Dependent worker in the formal private regime: fifth-category income tax, AFP/ONP, gratificaciones, CTS." },
+    { "id": "pe-mortgage-applicant", "label": "Mortgage applicant in Peru", "country": "PE", "description": "Lender-specific limits are unknown until a primary source is recorded; the engine must return 'unknown' rather than guess." }
+  ]
+}

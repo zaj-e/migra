@@ -1,0 +1,26 @@
+{
+  "$schema": "schema/registries.schema.json#/$defs/places",
+  "places": [
+    { "id": "ie", "name": "Ireland", "level": "country", "country": "IE", "parent": null, "selectable": false },
+    { "id": "ie-cork", "name": "County Cork", "level": "region", "country": "IE", "parent": "ie", "selectable": false },
+    { "id": "ie-cork-city", "name": "Cork city", "level": "city", "country": "IE", "parent": "ie-cork", "selectable": true },
+    { "id": "ie-kinsale", "name": "Kinsale", "level": "town", "country": "IE", "parent": "ie-cork", "selectable": true, "notes": "Town about 25 km from Cork city. Most sources publish only at County Cork or Cork city level; the UI must say which level a figure comes from." },
+    { "id": "ie-dublin", "name": "County Dublin", "level": "region", "country": "IE", "parent": "ie", "selectable": false },
+    { "id": "ie-dublin-city", "name": "Dublin city", "level": "city", "country": "IE", "parent": "ie-dublin", "selectable": true },
+    { "id": "pe", "name": "Peru", "level": "country", "country": "PE", "parent": null, "selectable": false },
+    { "id": "pe-lima-dept", "name": "Lima (department)", "level": "region", "country": "PE", "parent": "pe", "selectable": false },
+    { "id": "pe-lima-metro", "name": "Lima Metropolitana", "level": "city", "country": "PE", "parent": "pe-lima-dept", "selectable": true },
+    { "id": "pe-lima-barranco", "name": "Barranco", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true, "notes": "District list = the 12 districts of the BCRP housing price series; verify against BCRP before first use (Milestone 2)." },
+    { "id": "pe-lima-jesus-maria", "name": "Jesús María", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-la-molina", "name": "La Molina", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-lince", "name": "Lince", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-magdalena", "name": "Magdalena del Mar", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-miraflores", "name": "Miraflores", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-pueblo-libre", "name": "Pueblo Libre", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-san-borja", "name": "San Borja", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-san-isidro", "name": "San Isidro", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-san-miguel", "name": "San Miguel", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-surco", "name": "Santiago de Surco", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true },
+    { "id": "pe-lima-surquillo", "name": "Surquillo", "level": "zone", "country": "PE", "parent": "pe-lima-metro", "selectable": true }
+  ]
+}

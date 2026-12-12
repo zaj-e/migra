@@ -1,0 +1,4 @@
+{
+  "$schema": "schema/registries.schema.json#/$defs/metrics",
+  "metrics": []
+}
