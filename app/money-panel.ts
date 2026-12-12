@@ -19,7 +19,7 @@ function sourceRows(prefix: string, src: Rule['source'] | DataPoint['source']): 
   return [[`${prefix}Source`, `${src.publisher}: ${src.title} (${src.kind})`], [`${prefix}Link`, src.url], [`${prefix}Reuse terms`, src.reuse_terms]];
 }
 function conflictRows(cs: Conflict[] | undefined, unit: string): Row[] {
-  return (cs ?? []).map((c): Row => ['Other source', `${unit || c.range ? formatValue({ value: c.value, range: c.range, unit }) + ': ' : ''}${c.source.publisher}, ${c.source.title} (${c.source.url}). ${c.note}`]);
+  return (cs ?? []).map((c): Row => ['Other source', `${formatValue({ value: c.value, range: c.range, unit }).trim()}: ${c.source.publisher}, ${c.source.title} (${c.source.url}). ${c.note}`]);
 }
 export function ruleRows(r: Rule): Row[] {
   const rows: Row[] = [

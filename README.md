@@ -4,7 +4,7 @@ A small static web tool that compares **living in Lima (Peru)** with **living in
 
 **It never gives a total score, ranking, verdict or "winner".** You decide.
 
-Status: **Milestones 0-2 done** (scaffold, Money, Housing). Work is next; Phase 2 and 3 criteria are not built.
+Status: **Milestones 0-3 done** (scaffold, Money, Housing, Work). Phase 2 and 3 criteria are not built; the review milestone comes next.
 
 ## Principles
 

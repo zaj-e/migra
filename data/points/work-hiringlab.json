@@ -1,0 +1,48 @@
+{
+  "datapoints": [
+    {
+      "id": "job-postings-index-total-ie-latest",
+      "criterion": "work",
+      "metric": "job-postings-index-total",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 104.4,
+      "unit": "index",
+      "period": "7-day trailing average to 2026-12-04",
+      "period_end": "2026-12-04",
+      "source": {
+        "publisher": "Indeed Hiring Lab",
+        "title": "Job Postings Index, Ireland (aggregate_job_postings_IE.csv)",
+        "url": "https://github.com/hiring-lab/job_postings_tracker",
+        "kind": "market",
+        "reuse_terms": "Indeed Hiring Lab data, licensed CC BY 4.0 (LICENSE file in the repository): attribute Indeed Hiring Lab."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Total postings on Indeed in Ireland across ALL occupations, seasonally adjusted, 7-day trailing average, as % of the 1 Feb 2020 level (100 = same as then). It is a measure of advertised demand on one job site, not of hires, and says nothing about DevOps or Platform roles specifically or about Cork versus Dublin. Ireland has no sector-level breakdown in this dataset, and Peru is not covered."
+    },
+    {
+      "id": "job-postings-index-total-ie-prior-year",
+      "criterion": "work",
+      "metric": "job-postings-index-total-prior-year",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 105.68,
+      "unit": "index",
+      "period": "7-day trailing average to 2025-12-04",
+      "period_end": "2025-12-04",
+      "source": {
+        "publisher": "Indeed Hiring Lab",
+        "title": "Job Postings Index, Ireland (aggregate_job_postings_IE.csv)",
+        "url": "https://github.com/hiring-lab/job_postings_tracker",
+        "kind": "market",
+        "reuse_terms": "Indeed Hiring Lab data, licensed CC BY 4.0 (LICENSE file in the repository): attribute Indeed Hiring Lab."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "The same index one year before the latest observation, so the year-on-year change can be calculated by code. Total postings on Indeed in Ireland across ALL occupations, seasonally adjusted, 7-day trailing average, as % of the 1 Feb 2020 level (100 = same as then). It is a measure of advertised demand on one job site, not of hires, and says nothing about DevOps or Platform roles specifically or about Cork versus Dublin. Ireland has no sector-level breakdown in this dataset, and Peru is not covered."
+    }
+  ]
+}

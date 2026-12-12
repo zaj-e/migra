@@ -1,0 +1,95 @@
+{
+  "datapoints": [
+    {
+      "id": "job-cuts-amazon-ie-2026",
+      "criterion": "work",
+      "metric": "announced-job-cuts",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "unit": "jobs",
+      "period": "announced 2026-01-28",
+      "period_end": "2026-01-28",
+      "source": {
+        "publisher": "Eurofound (EU agency), European Restructuring Monitor",
+        "title": "Restructuring event: Amazon, Ireland (28 Jan 2026)",
+        "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/204126",
+        "kind": "official",
+        "reuse_terms": "Eurofound database; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Amazon, corporate roles in Ireland (sites in Cork, Dublin and Drogheda), part of a global cut of 16,000. Eurofound lists 300 to 325 jobs. Announced or planned cuts, often part of a global programme, not confirmed final redundancies. One employer only: this is NOT a count of layoffs in the sector, it does not include hiring, and big announcements are over-represented.",
+      "range": {
+        "low": 300,
+        "high": 325
+      }
+    },
+    {
+      "id": "job-cuts-oracle-ie-2026",
+      "criterion": "work",
+      "metric": "announced-job-cuts",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "unit": "jobs",
+      "period": "announced 2026-04-29",
+      "period_end": "2026-04-29",
+      "source": {
+        "publisher": "RTÉ News",
+        "title": "Fears for 150 Irish-based jobs at Oracle",
+        "url": "https://www.rte.ie/news/business/2026/0429/1570890-fears-for-150-irish-based-jobs-at-oracle/",
+        "kind": "secondary",
+        "reuse_terms": "News article; figure cited with link, no text copied."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Oracle, Ireland. A collective redundancy notification was received by the Department of Enterprise; RTÉ reports it is \"understood\" about 150 roles are at risk (the department did not confirm the number). Announced or planned cuts, often part of a global programme, not confirmed final redundancies. One employer only: this is NOT a count of layoffs in the sector, it does not include hiring, and big announcements are over-represented.",
+      "value": 150
+    },
+    {
+      "id": "job-cuts-meta-ie-2026",
+      "criterion": "work",
+      "metric": "announced-job-cuts",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "unit": "jobs",
+      "period": "announced 2026-05-20",
+      "period_end": "2026-05-20",
+      "source": {
+        "publisher": "Eurofound (EU agency), European Restructuring Monitor",
+        "title": "Restructuring event: Meta, Ireland (20 May 2026)",
+        "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/300426",
+        "kind": "official",
+        "reuse_terms": "Eurofound database; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Meta, Irish operation (about 1,800 employees), part of a global cut of about 8,000. Announced or planned cuts, often part of a global programme, not confirmed final redundancies. One employer only: this is NOT a count of layoffs in the sector, it does not include hiring, and big announcements are over-represented.",
+      "value": 350
+    },
+    {
+      "id": "job-cuts-tiktok-ie-dublin-2026",
+      "criterion": "work",
+      "metric": "announced-job-cuts",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "unit": "jobs",
+      "period": "announced 2026-07-01",
+      "period_end": "2026-07-01",
+      "source": {
+        "publisher": "Eurofound (EU agency), European Restructuring Monitor",
+        "title": "Restructuring event: TikTok, Dublin (1 Jul 2026)",
+        "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/300894",
+        "kind": "official",
+        "reuse_terms": "Eurofound database; figures cited with link (reuse terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "TikTok, Dublin office; the process was due to end by 31 Aug 2026. Published for the Dublin office. Announced or planned cuts, often part of a global programme, not confirmed final redundancies. One employer only: this is NOT a count of layoffs in the sector, it does not include hiring, and big announcements are over-represented.",
+      "value": 300
+    }
+  ]
+}

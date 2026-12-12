@@ -48,6 +48,12 @@
       "label": "First-home buyer in Peru (no home in Public Registries)",
       "country": "PE",
       "description": "Person of legal age who owns no home registered in Peru and applies for a Nuevo Crédito Mivivienda through a lender. Rules for ordinary bank mortgages outside the programme are not recorded."
+    },
+    {
+      "id": "ie-critical-skills-applicant",
+      "label": "Non-EEA national applying for a Critical Skills Employment Permit",
+      "country": "IE",
+      "description": "Person outside the EEA with a job offer in Ireland, applying for a Critical Skills Employment Permit (CSEP). Rules recorded here do not cover other permit types."
     }
   ]
 }

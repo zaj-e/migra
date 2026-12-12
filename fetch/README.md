@@ -12,6 +12,8 @@ python3 fetch/update.py --write          # writes the files; commit ONLY after t
 |---|---|---|---|
 | `cso.py` | CSO PxStat: HPM04, HPM05 (house prices), RIQ02 (RTB rents) | `data/points/housing-cso.json` | Kinsale uses Eircode area P17 for prices and the RTB "Kinsale, Cork" row for rents. A place with no published figure gets **no** data point (the UI falls back to a broader level and says so). |
 | `bcrp.py` | BCRPData API: apartment prices by district, price/rent ratio, bank mortgage rates | `data/points/housing-bcrp.json` | Series codes come from the BCRPData metadata catalogue. |
+| `hiringlab.py` | Indeed Hiring Lab job postings index, Ireland (CC BY 4.0) | `data/points/work-hiringlab.json` | Total postings only; no sector split for Ireland, and Peru is not covered. |
+| `cso.py` (`cso_ict`) | CSO PxStat EHQ03: employment and earnings, information and communication sector | `data/points/work-cso.json` | National figures only. |
 | `ecb.py` | ECB Data Portal MIR: Irish mortgage rates (reported by the Central Bank of Ireland) | `data/points/housing-ecb.json` | |
 
 Rules and conventions:
@@ -24,4 +26,4 @@ Rules and conventions:
 - Hand-researched data (rules, fees, FX points) is not touched by fetchers; it lives in other files and cites its source.
 - Offline tests: `python3 -m unittest discover -s fetch`.
 
-Not yet automated: FX (`data/points/money.json` is hand-entered), tax and lending rules, and the Daft.ie rental report (blocks automated access).
+Not automated (hand-entered, each citing its source): FX (`money.json`), tax, lending and permit rules, recruiter salary ranges (`work-salaries.json`, Morgan McKinley pages are JavaScript-driven), layoff announcements (`work-layoffs.json`), and Irish buying fees. The Daft.ie report, the SBS site, Indeed Peru and some lender PDFs block automated access.

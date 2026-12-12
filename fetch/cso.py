@@ -88,6 +88,30 @@ def rents() -> list[dict]:
     return pts
 
 
+# --- information and communication sector: employment and earnings (EHQ03) ----------------------
+def ict_sector() -> list[dict]:
+    c = Cube(dataset("EHQ03"))
+    quarters = c.labels["TLIST(Q1)"]
+    latest, prior = quarters[-1], quarters[-5]
+    sec, emp = "Information and communication (J)", "All employees"
+    src = _src("EHQ03", "Average Earnings, Hours Worked, Employment and Labour Costs, by NACE sector")
+    base = ("Sector J covers software publishing and development, IT services, telecoms, media and publishing: all employees and all occupations (managers, professionals and others). "
+            "It is a national figure, not a Cork or Dublin figure, and it is NOT a DevOps or Platform Engineer pay or headcount. ")
+    def get(stat, q):
+        return c.get(STATISTIC=stat, **{"TLIST(Q1)": q, "C02665V03225": sec, "C02397V02888": emp})
+    earn = [get("Average Weekly Earnings", q) for q in quarters[-4:]]
+    out = [
+        datapoint(id="ict-sector-employment-ie-latest", criterion="work", metric="ict-sector-employment", place_id="ie", level="country", value=get("Employment", latest),
+                  unit="persons", period=latest, period_end=quarter_end(latest), source=src, notes=base + "Employees in the quarter."),
+        datapoint(id="ict-sector-employment-ie-prior-year", criterion="work", metric="ict-sector-employment-prior-year", place_id="ie", level="country", value=get("Employment", prior),
+                  unit="persons", period=prior, period_end=quarter_end(prior), source=src, notes=base + "The same quarter a year earlier, so the year-on-year change can be calculated by code. The series is volatile quarter to quarter."),
+        datapoint(id="ict-sector-weekly-earnings-ie", criterion="work", metric="ict-sector-weekly-earnings", place_id="ie", level="country", range_=round_range(window_range(earn), 0),
+                  unit="EUR/week", currency="EUR", period=f"{quarters[-4]} to {latest} (4 quarters; central = median)", period_end=quarter_end(latest), source=src,
+                  notes=base + "Average weekly earnings including irregular pay and bonuses. Range = lowest and highest quarter; central = median. Multiply by 52 for a yearly figure: that is an average over everyone in the sector."),
+    ]
+    return out
+
+
 def fetch() -> list[dict]:
     return prices() + rents()
 

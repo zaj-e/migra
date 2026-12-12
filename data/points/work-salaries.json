@@ -1,0 +1,207 @@
+{
+  "datapoints": [
+    {
+      "id": "salary-devops-engineer-ie-cork",
+      "criterion": "work",
+      "metric": "salary-annual-devops-engineer",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 55000,
+        "high": 75000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "DevOps Engineer Salaries Cork: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/devops-engineer/cork",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level."
+    },
+    {
+      "id": "salary-devops-engineer-ie-dublin",
+      "criterion": "work",
+      "metric": "salary-annual-devops-engineer",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 65000,
+        "high": 80000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "DevOps Engineer Salaries Dublin: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/devops-engineer/dublin",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level. Published for \"Dublin\" (County Dublin level), not Dublin City alone."
+    },
+    {
+      "id": "salary-sre-ie-cork",
+      "criterion": "work",
+      "metric": "salary-annual-sre",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 50000,
+        "high": 65000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "Site Reliability Engineer Salaries Cork: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/site-reliability-engineer/cork",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level. Related role, shown because no Platform Engineer figure is published."
+    },
+    {
+      "id": "salary-sre-ie-dublin",
+      "criterion": "work",
+      "metric": "salary-annual-sre",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 55000,
+        "high": 70000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "Site Reliability Engineer Salaries Dublin: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/site-reliability-engineer/dublin",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level. Related role. County Dublin level."
+    },
+    {
+      "id": "salary-cloud-engineer-ie-cork",
+      "criterion": "work",
+      "metric": "salary-annual-cloud-engineer",
+      "place": {
+        "id": "ie-cork",
+        "level": "region"
+      },
+      "range": {
+        "low": 50000,
+        "high": 65000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "Cloud Engineer Salaries Cork: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/cloud-engineer/cork",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level. Related role."
+    },
+    {
+      "id": "salary-cloud-engineer-ie-dublin",
+      "criterion": "work",
+      "metric": "salary-annual-cloud-engineer",
+      "place": {
+        "id": "ie-dublin",
+        "level": "region"
+      },
+      "range": {
+        "low": 55000,
+        "high": 65000
+      },
+      "unit": "EUR/year",
+      "currency": "EUR",
+      "period": "2026 salary guide (undated page)",
+      "source": {
+        "publisher": "Morgan McKinley (recruitment firm)",
+        "title": "Cloud Engineer Salaries Dublin: 2026 Salary Guide",
+        "url": "https://www.morganmckinley.com/ie/salary-guide/data/cloud-engineer/dublin",
+        "kind": "secondary",
+        "reuse_terms": "Recruiter website content; figures cited with link, no text copied (reuse terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Recruiter's 'estimated average salary range' for permanent roles, based on its own placements (it says it covers industry, location and seniority together). Annual, gross, all levels combined: NO split by seniority is published on the page, so junior, mid and senior cannot be shown separately. A range with no central value is published, so none is given. Published for 'Cork' without saying whether that is the city or the county, so it is stored at County Cork level. Related role. County Dublin level."
+    },
+    {
+      "id": "salary-devops-pe",
+      "criterion": "work",
+      "metric": "salary-monthly-devops-engineer-pen",
+      "place": {
+        "id": "pe",
+        "level": "country"
+      },
+      "range": {
+        "low": 3700,
+        "central": 7298,
+        "high": 12000
+      },
+      "unit": "PEN/month",
+      "currency": "PEN",
+      "period": "as updated 12 Mar 2026 (page for \"devops\" in Peru)",
+      "source": {
+        "publisher": "Indeed Peru",
+        "title": "Sueldo de DevOps engineer en Perú",
+        "url": "https://pe.indeed.com/career/devops-engineer/salaries",
+        "kind": "secondary",
+        "reuse_terms": "Job-site content; figures cited with link, no text copied (terms not reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "verification": "unverified",
+      "notes": "UNVERIFIED. Indeed Peru blocks automated access from this environment, so these numbers were read from a search-engine extract of the page and could not be checked on the page itself. Self-reported and posted salaries, based on few postings, all levels combined, not split by seniority and not specific to Lima (published for Peru). Whether it is gross or net is not stated (monthly base salary is the usual meaning). Not a recruiter guide or an official statistic. No platform-engineer figure.",
+      "conflicts": [
+        {
+          "value": 6394,
+          "source": {
+            "publisher": "Indeed Peru",
+            "title": "Sueldo de DevOps engineer en Perú",
+            "url": "https://pe.indeed.com/career/devops-engineer/salaries",
+            "kind": "secondary",
+            "reuse_terms": "Job-site content; figures cited with link, no text copied (terms not reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "Another Indeed Peru page for \"devops\" gave an average of S/ 6,394 per month (updated 12 Oct 2026), also read from a search extract."
+        },
+        {
+          "value": 6686,
+          "source": {
+            "publisher": "Indeed Peru",
+            "title": "Sueldo de DevOps engineer en Perú",
+            "url": "https://pe.indeed.com/career/devops-engineer/salaries",
+            "kind": "secondary",
+            "reuse_terms": "Job-site content; figures cited with link, no text copied (terms not reviewed)."
+          },
+          "retrieved_on": "2026-12-12",
+          "note": "The same site gave an average of S/ 6,686 per month for \"Lima, Lima\" (search extract)."
+        }
+      ]
+    }
+  ]
+}

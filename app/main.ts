@@ -2,6 +2,7 @@ import { criteria, dataPoints, places, rules } from './data';
 import { h } from './dom';
 import { mountMoney } from './money-panel';
 import { mountHousing } from './housing-panel';
+import { mountWork } from './work-panel';
 import { buildExport, exportFileName, parseImport, type Snapshot, type State } from './state';
 import { deleteAllMyData, loadSnapshots, loadState, saveSnapshots, saveState } from './storage';
 import { oldestRetrieved } from '../engine/freshness';
@@ -67,8 +68,10 @@ function renderPanels() {
       const host = h('div');
       section.append(host);
       mountHousing(host, { state, persist, today });
-    } else {
-      section.append(h('p', { class: 'muted', text: `${crit.description ?? ''} Built in a later milestone; no figures are shown until each one has a source.` }));
+    } else if (cid === 'work') {
+      const host = h('div');
+      section.append(host);
+      mountWork(host, { state, persist, today });
     }
     main.append(section);
   }

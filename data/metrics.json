@@ -227,6 +227,126 @@
         "min": 1,
         "max": 25
       }
+    },
+    {
+      "id": "salary-annual-devops-engineer",
+      "criterion": "work",
+      "label": "DevOps Engineer salary, all levels combined (recruiter guide)",
+      "unit": "EUR/year",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 15000,
+        "max": 300000
+      }
+    },
+    {
+      "id": "salary-annual-sre",
+      "criterion": "work",
+      "label": "Site Reliability Engineer salary, all levels combined (recruiter guide)",
+      "unit": "EUR/year",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 15000,
+        "max": 300000
+      }
+    },
+    {
+      "id": "salary-annual-cloud-engineer",
+      "criterion": "work",
+      "label": "Cloud Engineer salary, all levels combined (recruiter guide)",
+      "unit": "EUR/year",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 15000,
+        "max": 300000
+      }
+    },
+    {
+      "id": "salary-monthly-devops-engineer-pen",
+      "criterion": "work",
+      "label": "DevOps salary per month (job-site data)",
+      "unit": "PEN/month",
+      "currency_required": true,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 800,
+        "max": 60000
+      }
+    },
+    {
+      "id": "ict-sector-weekly-earnings",
+      "criterion": "work",
+      "label": "Average weekly earnings, information and communication sector, all employees",
+      "unit": "EUR/week",
+      "currency_required": true,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 300,
+        "max": 6000
+      }
+    },
+    {
+      "id": "ict-sector-employment",
+      "criterion": "work",
+      "label": "Employees in the information and communication sector",
+      "unit": "persons",
+      "currency_required": false,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 10000,
+        "max": 1000000
+      }
+    },
+    {
+      "id": "ict-sector-employment-prior-year",
+      "criterion": "work",
+      "label": "Employees in the information and communication sector, same quarter a year earlier",
+      "unit": "persons",
+      "currency_required": false,
+      "freshness_months": 3,
+      "plausible": {
+        "min": 10000,
+        "max": 1000000
+      }
+    },
+    {
+      "id": "job-postings-index-total",
+      "criterion": "work",
+      "label": "Indeed job postings index, all occupations (1 Feb 2020 = 100)",
+      "unit": "index",
+      "currency_required": false,
+      "freshness_months": 1,
+      "plausible": {
+        "min": 10,
+        "max": 400
+      }
+    },
+    {
+      "id": "job-postings-index-total-prior-year",
+      "criterion": "work",
+      "label": "Indeed job postings index, all occupations, one year earlier",
+      "unit": "index",
+      "currency_required": false,
+      "freshness_months": 1,
+      "plausible": {
+        "min": 10,
+        "max": 400
+      }
+    },
+    {
+      "id": "announced-job-cuts",
+      "criterion": "work",
+      "label": "Announced job cuts at one employer in Ireland",
+      "unit": "jobs",
+      "currency_required": false,
+      "freshness_months": 12,
+      "plausible": {
+        "min": 1,
+        "max": 20000
+      }
     }
   ]
 }

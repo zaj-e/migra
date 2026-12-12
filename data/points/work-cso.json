@@ -1,0 +1,75 @@
+{
+  "datapoints": [
+    {
+      "id": "ict-sector-employment-ie-latest",
+      "criterion": "work",
+      "metric": "ict-sector-employment",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 112400.0,
+      "unit": "persons",
+      "period": "2026Q3",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Average Earnings, Hours Worked, Employment and Labour Costs, by NACE sector (PxStat table EHQ03)",
+        "url": "https://data.cso.ie/table/EHQ03",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Sector J covers software publishing and development, IT services, telecoms, media and publishing: all employees and all occupations (managers, professionals and others). It is a national figure, not a Cork or Dublin figure, and it is NOT a DevOps or Platform Engineer pay or headcount. Employees in the quarter."
+    },
+    {
+      "id": "ict-sector-employment-ie-prior-year",
+      "criterion": "work",
+      "metric": "ict-sector-employment-prior-year",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "value": 114200.0,
+      "unit": "persons",
+      "period": "2025Q3",
+      "period_end": "2025-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Average Earnings, Hours Worked, Employment and Labour Costs, by NACE sector (PxStat table EHQ03)",
+        "url": "https://data.cso.ie/table/EHQ03",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Sector J covers software publishing and development, IT services, telecoms, media and publishing: all employees and all occupations (managers, professionals and others). It is a national figure, not a Cork or Dublin figure, and it is NOT a DevOps or Platform Engineer pay or headcount. The same quarter a year earlier, so the year-on-year change can be calculated by code. The series is volatile quarter to quarter."
+    },
+    {
+      "id": "ict-sector-weekly-earnings-ie",
+      "criterion": "work",
+      "metric": "ict-sector-weekly-earnings",
+      "place": {
+        "id": "ie",
+        "level": "country"
+      },
+      "range": {
+        "low": 1696.0,
+        "central": 1713.0,
+        "high": 1847.0
+      },
+      "unit": "EUR/week",
+      "currency": "EUR",
+      "period": "2025Q4 to 2026Q3 (4 quarters; central = median)",
+      "period_end": "2026-09-30",
+      "source": {
+        "publisher": "Central Statistics Office (CSO)",
+        "title": "Average Earnings, Hours Worked, Employment and Labour Costs, by NACE sector (PxStat table EHQ03)",
+        "url": "https://data.cso.ie/table/EHQ03",
+        "kind": "official",
+        "reuse_terms": "CSO and RTB statistics: reuse permitted with attribution per the CSO copyright notice (terms not separately reviewed)."
+      },
+      "retrieved_on": "2026-12-12",
+      "notes": "Sector J covers software publishing and development, IT services, telecoms, media and publishing: all employees and all occupations (managers, professionals and others). It is a national figure, not a Cork or Dublin figure, and it is NOT a DevOps or Platform Engineer pay or headcount. Average weekly earnings including irregular pay and bonuses. Range = lowest and highest quarter; central = median. Multiply by 52 for a yearly figure: that is an average over everyone in the sector."
+    }
+  ]
+}
